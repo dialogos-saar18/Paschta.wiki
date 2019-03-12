@@ -1,1 +1,1 @@
-... Hello World
+Aus der Perspektive heraus
