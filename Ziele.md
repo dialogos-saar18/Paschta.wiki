@@ -1,10 +1,15 @@
 #zusammenfassende 1-2 Sätze á la abstract
+-> berührungsfreie Benutzung von Chefkoch, möglichst vollständig, intuitiv / benutzerorientiert, kochen erleichtern
+
+# Wie hieß nochmal die Programmierstrategie, wo man immer kleine Häppchen macht? ->Sollte man in diesem Zusammenhang was dazu sagen?
 
 Ausgehend von unseren eigenen Erfahrungen in der Küche haben wir unabhängig voneinander den Bedarf für ein sprachgesteuertes Kochbuch erkannt. Oft hat man beim Kochen die Hände voll. Dann ist es kompliziert, gleichzeitig noch im Rezept nach Informationen zu suchen. Noch viel häufiger sind die Hände #dreckig. Insbesondere bei Rezepten in digitaler Form, sprich: die auf dem Handy oder Tablet liest, kann man in diesem Fall nicht einfach nachschlagen, da man das Kochbuch bzw. vor allem die elektronischen Geräte nicht #beschmutzen möchte. Auch Wasser oder Hitze können in einer Küche Gefahren für Smartphone und Tablet darstellen. <br>
 Daher ist die Küche als Anwendungsbereich für Dialogsysteme geradezu prädästiniert (#typischer/klasssicher Anwendungsbereich). Die Bedienung erfolgt kontaktlos. So können die Hände noch so voll oder #schmutzig sein, auf das System kann jederzeit zugegriffen werden.
 
+<h3>Inhaltliche Zielsetzung</h3>
 Unser ursprüngliches Ziel war es, eine vollständige Bedienung für ein Rezeptportal aus dem Internet zu erstellen. Aus der Vielfalt an Rezeptportalen haben wir uns für <i>chefkoch.de</i> entschieden. Zum Einen stellt <i>chefkoch.de</i>  die größte Sammlung an Rezepten bereit. Zum Anderen sind die Einträge bei <i>chefkoch.de</i> am einheitlichsten strukturiert. Uns war klar, dass wir die Informationen der #bereitgestellten Rezepte extrahieren mussten. Daher haben wir den Aufbau der Rezepteinträge in die #Themenabgrenzung #mit einbezogen. <br>
-Von der Auswahl der Rezepte über die Abfrage einzelner Informationen aus dem 
-alle Funktionen
-Einschränlungen
+Von der Suche und Auswahl der Rezepte über die Abfrage einzelner Informationen zu den Zutaten und Arbeitsschritten eines Rezepts bis hin zur Umrechnung der Mengenangaben und dem Erstellen (#der Erstellung?) eines Einkaufszettels wollten wir alle Aspekte der Benutzung der #Seite <i>chefkoch.de</i> abdecken. Außerdem haben wir von Anfang an die Möglichkeit offen gehalten, den Dialog so zu erweitern, dass mehrere Rezepte gleichzeitig gekocht werden könnten. <br>
+Die <u>zentrale und wichtigste Aufgabe</u> des Kochvorgangs und damit auch des Dialogs ist die Extraktion der Informationen zu Zutaten und #Vorgehensweise sowie deren Wiedergabe #anhand der Fragen des Nutzers. Auf diese Aufgabe haben wir uns vorrangig konzentriert. Manche unserer Ideen waren aus verschiedenen Gründen nicht im Rahmen des Softwareprojekts umsetzbar. Insbesondere hat sich im Laufe der Entwicklung herausgestellt, dass sich die Suche nach und Auswahl von Rezepten und Zutaten sowohl aus technischer als auch aus benutzerorientierter Perspektive nur sehr schwer umsetzen lassen würde. 
 
+<h3>Zielsetzung in der Bedienung</h3>  <!-- Benutzerorientierte Zielsetzung? -->
+Auf einer zweiten #Dimension war Benutzerorientierung (#-tiertheit?) ein zentraler Punkt unserer Zielsetzung. Der Dialog soll(#te) intuitiv zu bedienen sein. Dafür müssen die Formulierungen der Sprachausgabe klar aber auch knapp sein. Zu lange Monologe sind für den Nutzer nur schwer zu verarbeiten
