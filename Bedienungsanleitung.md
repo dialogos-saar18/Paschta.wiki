@@ -1,0 +1,1 @@
+Readme + Grundsätzliche Funktionsweise näher erläutern = kurzer Abriss: was kann der Dialog, wofür braucht man ihn?
