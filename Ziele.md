@@ -17,7 +17,13 @@ Die <u>zentrale und wichtigste Aufgabe</u> des Kochvorgangs und damit auch des D
 Auf einer zweiten #Dimension war Benutzerorientierung (#-tiertheit?) ein zentraler Punkt unserer Zielsetzung. Der Dialog soll(#te) intuitiv zu bedienen sein. Dafür müssen die Formulierungen der Sprachausgabe klar aber auch knapp sein. Zu lange Monologe sind für den Nutzer nur schwer zu verarbeiten. Außerdem werden Erklärungen, und ganz besonders langwierige, von erfahrenen Nutzern als lästig empfunden. Idealerweise passt sich der Dialog der Erfahrung des Nutzers an. <br>
 Des Weiteren muss der #Aufbau/Verlauf des Dialogs logisch sein und zum Anwendunsszenario passen. Der Nutzer muss zu jedem Zeitpunkt alle nötigen Informationen zur Verfügung haben. Manche Punkte können übersprungen werde, andere sind wichtig und müssen in jeder Ausführung vorkommen. <br>
 Natürliche Sprache ist sehr vielfältig. Eine große Bandbreite an Formulierungen, die der Dialog verstehen kann, machen das Programm zugänglicher. Der Nutzer soll nicht zuerst lernen müssen, welche Befehle das System verarbeiten kann. Stattdessen ist es wichtig, dass der Nutzer seine Fragen und Befehle frei gestalten kann. Dies ermöglicht ein #ungezwungenes natürlichsprachliches Erlebnis. Für die Zusammenstellung der möglichen Spracheingaben sind Usertests besonders wichtig, da so mehr als nur der #Wortschatz der beteiligten Programmierer in Betracht gezogen werden kann. <br>
-Manche Funktionen des Dialogs erfordern sorgfältigeres Grounding als andere. Beispielsweise beim Beenden des Dialogs ist eine Nachfrage durchaus sinnvoll. Übertriebenes Grounding hingegen wirkt ebenso wie überflüssige Erklärungen #lästig und sollte adher vermieden werden. 
+Manche Funktionen des Dialogs erfordern sorgfältigeres Grounding als andere. Beispielsweise beim Beenden des Dialogs ist eine Nachfrage durchaus sinnvoll. Übertriebenes Grounding hingegen wirkt ebenso wie überflüssige Erklärungen #lästig und sollte daher vermieden werden. 
 
 <h3>Auch praxistauglich</h3>
+Schließlich #war/ist es uns wichtig, dass unser Projekt gerechtfertigt ist. Das bedeutet, es muss Bedarf dafür vorhanden sein, es muss zugänglich und benutzbar sein und es muss im Praxistest auf positive Resonanz stoßen. 
+
+<h3>Fazit</h3>
+Erreicht? Wie? Warum nicht?
+#diesen Punkt auf die anderen drei verteilen?
+
 Das Projekt muss Praxistests standhalten und so seine #Tauglichkeit/Berechtiung unter Beweis stellen.
