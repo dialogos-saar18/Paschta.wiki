@@ -6,7 +6,7 @@ Welcome to the Paschta wiki! Hier entsteht gerade die Projektdokumentation zum S
 <li>[[User Stories]]</li>
 <li>[[Bedienungsanleitung]]</li>
 <li>[[Struktur des Projekts]]</li>
-<li>[[Herausforderungen & Lösungen]]</li>
+<li>[[Herausforderungen und Lösungen]]</li>
 <li>[[Future Work]]</li>
 <li>[[Fazit]]</li>
 </ul>
