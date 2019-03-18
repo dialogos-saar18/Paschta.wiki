@@ -1,14 +1,11 @@
+<br>
+
 Readme + Grundsätzliche Funktionsweise näher erläutern = kurzer Abriss: was kann der Dialog, wofür braucht man ihn?
 
-
-
-
-
-
-
-
-
-
+<br>
+<br>
+<br>
+<br>
 
 ### DialogOs installieren
 - Voraussetzung Java und JRE; Download beispielsweise <a href="https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html">hier</a>.
