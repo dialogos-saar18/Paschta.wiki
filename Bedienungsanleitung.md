@@ -16,11 +16,11 @@ Das Projekt <i>Paschta</i> basiert auf dem Dialogentwickler DialogOS. Diese Prog
 - DialogOS selbst kann <a href= "https://www.dialogos.app/de/index.html">hier</a> heruntergeladen werden. Bei der Installation kann man auswählen, welche Plugins im Programm #installiert werden sollen. Die vorangewählten Plugins genügen für die Ausführung von <i>Paschta</i>.
 
 <h3>Den Client starten</h3>
-- Der <i>Paschta</i>-Ordner muss sich in einem Unterverzeichnis von C:\ befinden.
+
+- #Das Repository herunterladen. Der <i>Paschta</i>-Ordner muss sich in einem Unterverzeichnis von <code>C:\</code> befinden.
 - In der Kommandozeile in den Ordner navigieren (dafür auf Windows <i>cmd.exe</i> verwenden oder in der <i>PowerShell</i> zuerst ```cmd``` eingeben).
 - ```gradlew runClient``` eingeben und die ```Enter```-Taste drücken.
 - Warten, bis ```new state: CONNECTING```angezeigt wird.
-
 - <details>
   <summary>Navigation auf der Kommandozeile</summary>
   <br>
@@ -32,13 +32,12 @@ Das Projekt <i>Paschta</i> basiert auf dem Dialogentwickler DialogOS. Diese Prog
   <li>Mit <code>cd</code>, dann _Leerzeichen_ und einem Pfad kann man direkt in den gewünschten Ordner wechseln.</li>
   <li>Mit <code>cd..</code> kann man eine Ordnerebene höher wechseln.</li>
   </ul>
-</details>
-<h4>Beispiel:</h4>
+  <h4>Beispiel:</h4>
+  <img src="https://user-images.githubusercontent.com/36304889/52163374-64abf980-26e1-11e9-9c77-4f097fdb6837.JPG"></img>
+  </details>
 
+<h3>Den Dialog starten</h3>
 
-![Kommandozeile](https://user-images.githubusercontent.com/36304889/52163374-64abf980-26e1-11e9-9c77-4f097fdb6837.JPG)
-
-### Den Dialog starten
 - Den Dialog im Ordner ```Dialoge``` auswählen und mit Doppelklick öffnen. (Wir empfehlen ```kochbuch_ohne_liste.dos```, da ```kochbuch_mit_liste.dos``` momentan nur im _Stillen Modus_ von DialogOS funktioniert.)
 <br>Alternativ kann man zunächst DialogOS starten und dann im Programm den Dialog öffnen.
 - Im oberen Bereich des Fensters auf ```Ausführen``` klicken, um den Dialog zu starten.<br>
