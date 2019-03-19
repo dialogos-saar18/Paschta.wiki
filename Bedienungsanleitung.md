@@ -11,13 +11,14 @@ Das Projekt <i>Paschta</i> basiert auf dem Dialogentwickler DialogOS. Diese Prog
 <br>
 
 <h3>DialogOs installieren</h3>
+
 - Für die Verwendung von DialogOS werden Java und JRE vorausgesetzt. Die Installationsdateien können beispielsweise <a href="https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html">hier</a> heruntergeladen werden. <br>
 <u>Hinweis</u>: Falls nicht die aktuelle Java-Version installiert ist, muss Java möglicherweise neu installiert werden. Ein Update genügt unter Umständen nicht.
 - DialogOS selbst kann <a href= "https://www.dialogos.app/de/index.html">hier</a> heruntergeladen werden. Bei der Installation kann man auswählen, welche Plugins im Programm #installiert werden sollen. Die vorangewählten Plugins genügen für die Ausführung von <i>Paschta</i>.
 
 <h3>Den Client starten</h3>
 
-- #Das Repository herunterladen. Der <i>Paschta</i>-Ordner muss sich in einem Unterverzeichnis von <code>C:\</code> befinden.
+- #Das Repository herunterladen#. Der <i>Paschta</i>-Ordner muss sich in einem Unterverzeichnis von <code>C:\</code> befinden.
 - In der Kommandozeile in den Ordner navigieren (dafür auf Windows <i>cmd.exe</i> verwenden oder in der <i>PowerShell</i> zuerst ```cmd``` eingeben).
 - ```gradlew runClient``` eingeben und die ```Enter```-Taste drücken.
 - Warten, bis ```new state: CONNECTING```angezeigt wird.
@@ -38,7 +39,9 @@ Das Projekt <i>Paschta</i> basiert auf dem Dialogentwickler DialogOS. Diese Prog
 
 <h3>Den Dialog starten</h3>
 
-- Den Dialog im Ordner ```Dialoge``` auswählen und mit Doppelklick öffnen. (Wir empfehlen ```kochbuch_ohne_liste.dos```, da ```kochbuch_mit_liste.dos``` momentan nur im _Stillen Modus_ von DialogOS funktioniert.)
+- Den Dialog ```kochbuch_ohne_liste.dos``` im Ordner ```Dialoge``` auswählen öffnen. 
+<img src="https://user-images.githubusercontent.com/36304889/54613668-647e7800-4a5b-11e9-8a9d-9c09eb265640.png" alt="Dialog mit DialogOS öffnen"></img>
+<img src="https://user-images.githubusercontent.com/36304889/54614106-26ce1f00-4a5c-11e9-8565-6fc25eba009a.png" alt="Dialog aus DialogOS öffnen"></img>
 <br>Alternativ kann man zunächst DialogOS starten und dann im Programm den Dialog öffnen.
 - Im oberen Bereich des Fensters auf ```Ausführen``` klicken, um den Dialog zu starten.<br>
 ![ausfuhren](https://user-images.githubusercontent.com/36304889/52163474-cde03c80-26e2-11e9-8038-39111c5a537e.JPG)
