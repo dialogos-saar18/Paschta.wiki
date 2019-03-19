@@ -38,15 +38,17 @@ Das Projekt <i>Paschta</i> basiert auf dem Dialogentwickler DialogOS. Diese Prog
   </details>
 
 <h3>Den Dialog starten</h3>
+<ul>
+  <li>Den Dialog <code>kochbuch_ohne_liste.dos</code> im Ordner <i>Dialoge</i> auswählen öffnen. 
+<br>
+Wir empfehlen, den Dialog aus dem Programm heraus zu öffnen. Alternativ kann man den Dialog auch per Doppelklick auf die Datei öffnen.
+<div style="float:left;"><img src="https://user-images.githubusercontent.com/36304889/54613668-647e7800-4a5b-11e9-8a9d-9c09eb265640.png" alt="Dialog mit DialogOS öffnen" height="260"></img>   <img src="https://user-images.githubusercontent.com/36304889/54614106-26ce1f00-4a5c-11e9-8565-6fc25eba009a.png" alt="Dialog aus DialogOS öffnen" height="260"></img></div></li>
+<li>Im oberen Bereich des Fensters auf <code>Ausführen</code> klicken, um den Dialog zu starten.<br>
+<img src="https://user-images.githubusercontent.com/36304889/52163474-cde03c80-26e2-11e9-8038-39111c5a537e.JPG"></li>
+<li>Wir empfehlen, ein Blootooth-Headset zu benutzten, um den Dialog optimal zu benutzen.</li>
+(<li>In <code>kochbuch_mit_liste.dos</code> muss im Scriptknoten <i>"Zutatenliste einlesen"</i> (hellblau, markiert mit einer roten Notiz) der Dateipfad für die Datei <code>Zutatenliste.txt</code> in der ersten Zeile ausgebessert werden. Dabei müssen Slashes (<code>/</code>), keine Backslashes (<code>\</code>) verwendet werden!</li>)
+</ul>
 
-- Den Dialog ```kochbuch_ohne_liste.dos``` im Ordner ```Dialoge``` auswählen öffnen. 
-<img src="https://user-images.githubusercontent.com/36304889/54613668-647e7800-4a5b-11e9-8a9d-9c09eb265640.png" alt="Dialog mit DialogOS öffnen"></img>
-<img src="https://user-images.githubusercontent.com/36304889/54614106-26ce1f00-4a5c-11e9-8565-6fc25eba009a.png" alt="Dialog aus DialogOS öffnen"></img>
-<br>Alternativ kann man zunächst DialogOS starten und dann im Programm den Dialog öffnen.
-- Im oberen Bereich des Fensters auf ```Ausführen``` klicken, um den Dialog zu starten.<br>
-![ausfuhren](https://user-images.githubusercontent.com/36304889/52163474-cde03c80-26e2-11e9-8038-39111c5a537e.JPG)
-- Wir empfehlen, ein Blootooth-Headset zu benutzten, um den Dialog optimal zu benutzen.
-- In ```kochbuch_mit_liste.dos```muss im Scriptknoten (hellblau, markiert mit einer roten Notiz) _"Zutatenliste einlesen"_ der Dateipfad für die Datein ```Zutatenliste.txt``` in der ersten Zeile ausgebessert werden. Dabei müssen Slashes (```/```), keine Backslashes (```\```) verwendet werden!
 
 ### Feedback geben
 -	Probleme, Wünsche, Anregungen, Fragen! Es soll Spaß machen, mit dem Dialog zu kochen. Es soll einfach und intuitiv sein.
@@ -55,3 +57,6 @@ Das Projekt <i>Paschta</i> basiert auf dem Dialogentwickler DialogOS. Diese Prog
 
 
 Autor: Theresa Schmidt
+
+
+<!-- <div style="float:right;"><img src="https://user-images.githubusercontent.com/36304889/52164739-7c41ad00-26f6-11e9-8a6c-f150a3346219.JPG" alt="Logo: Eule mit Chefkochmütze" height="180" align="right"></img></div> -->
