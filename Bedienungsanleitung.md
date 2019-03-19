@@ -10,7 +10,7 @@ Unser Projekt setzt sich zusammen aus einem DialogOS-Dialog und einem Client. F�
 Zuerst öffnet sich eine Eingabezeile, in der man die URL eines Rezeptes auf <code>chefkoch.de</code> eingeben kann. Der Dialog bestätigt das Laden des Rezepts. Dann kann man die Mengenangaben des Rezeptes umrechnen lassen. Als letzter Teil der Einleitung erhält der Benutzer die Möglichkeit, sich die Funktionsweise des Dialogs genauer erklären zu lassen. Man kann jederzeit auf diesen Hilfedialog zurückkehren. <br>
 Im Hauptteil des Dialogs kann der Nutzer nach verschiedenen Informationen fragen. Dazu gehören eine Auflistung der Zutaten, sowie das Erstellen eines Einkaufszettels. Außerdem kann man auch nach einzelnen Zutaten fragen. Beispielsweise kann der Dialog auf Fragen der Form <i>"Wie viel [Zutat xy] brauche ich?"</i> oder <i>"Brauche ich [Zutat xy]?"</i> antworten. Ferner können die Zubereitungsanleitung und weitere Informationen wie Koch- oder Arbeitszeit, Angaben zu den Kalorien oder der Schwierigkeitsgrad abgefragt werden. <br>
 Beim Beenden des Dialogs fragt das Dialogsystem zur Sicherheit nach, ob man wirklich beenden möchte.
-Beispieldialoge finden sich <a href="">hier</a>.
+Beispieldialoge finden sich <a href="User-Stories">hier</a>.
 
 <a name=DialogOS><h3>Installation von DialogOS</h3></a>
 Das Projekt <i>Paschta</i> basiert auf dem Dialogentwickler DialogOS. Diese Programm realisiert Dialoge als Automaten mit verschiedenen Knoten für verschiedene Funktionalitäten. DialogOS ist so konzipiert, dass auch unerfahrene Nutzer leicht einfache Dialogsysteme entwickeln können. Gleichzeitig bietet es fortgeschritteneren Nutzern, viele Möglichkeiten, auch komplexe ##Dialoge zu entwerfen. <br>
