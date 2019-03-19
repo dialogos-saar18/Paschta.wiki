@@ -10,15 +10,14 @@ Das Projekt <i>Paschta</i> basiert auf dem Dialogentwickler DialogOS. Diese Prog
 <a href= "https://www.dialogos.app/de/index.html">Mehr Informationen</a>.
 <br>
 
-### DialogOs installieren
+<h3>DialogOs installieren</h3>
 - Für die Verwendung von DialogOS werden Java und JRE vorausgesetzt. Die Installationsdateien können beispielsweise <a href="https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html">hier</a> heruntergeladen werden. <br>
 <u>Hinweis</u>: Falls nicht die aktuelle Java-Version installiert ist, muss Java möglicherweise neu installiert werden. Ein Update genügt unter Umständen nicht.
-- DialogOS selbst kann <a href= "https://www.dialogos.app/de/index.html">hier</a> heruntergeladen werden.
-- Bei „Select Components“ alles anwählen.
+- DialogOS selbst kann <a href= "https://www.dialogos.app/de/index.html">hier</a> heruntergeladen werden. Bei der Installation kann man auswählen, welche Plugins im Programm #installiert werden sollen. Die vorangewählten Plugins genügen für die Ausführung von <i>Paschta</i>.
 
-### Den Client starten
-- Der _Paschta_-Ordner muss sich in einem Unterverzeichnis von C:\ befinden.
-- In der Kommandozeile in den Ordner navigieren (dafür auf Windows _cmd.exe_ verwenden oder in der _PowerShell_ zuerst ```cmd``` eingeben).
+<h3>Den Client starten</h3>
+- Der <i>Paschta</i>-Ordner muss sich in einem Unterverzeichnis von C:\ befinden.
+- In der Kommandozeile in den Ordner navigieren (dafür auf Windows <i>cmd.exe</i> verwenden oder in der <i>PowerShell</i> zuerst ```cmd``` eingeben).
 - ```gradlew runClient``` eingeben und die ```Enter```-Taste drücken.
 - Warten, bis ```new state: CONNECTING```angezeigt wird.
 
@@ -26,12 +25,12 @@ Das Projekt <i>Paschta</i> basiert auf dem Dialogentwickler DialogOS. Diese Prog
   <summary>Navigation auf der Kommandozeile</summary>
   <br>
   <ul>
-<li><code>cmd.exe</code> ausführen (einfach in die Suche eingeben)</li>
-<li>Jede Befehlszeile beginnt mit dem Pfad zu dem Ordner, in dem man sich gerade befindet. Dahinter kann man einen Befehl eintippen und mit der <code>Enter</code>-Taste bestätigen.</li>
-<li>Mit <code>dir</code> kann man sich den Inhalt des aktuellen Ordners anzeigen lassen.</li>
-<li>Mit <code>cd</code>, dann _Leerzeichen_ und _Ordnername_ kannst du in einen Unterordner wechseln.</li>
-<li>Mit <code>cd</code>, dann _Leerzeichen_ und einem Pfad kann man direkt in den gewünschten Ordner wechseln.</li>
-<li>Mit <code>cd..</code> kann man eine Ordnerebene höher wechseln.</li>
+  <li><code>cmd.exe</code> ausführen (einfach in die Suche eingeben)</li>
+  <li>Jede Befehlszeile beginnt mit dem Pfad zu dem Ordner, in dem man sich gerade befindet. Dahinter kann man einen Befehl eintippen und mit der <code>Enter</code>-Taste bestätigen.</li>
+  <li>Mit <code>dir</code> kann man sich den Inhalt des aktuellen Ordners anzeigen lassen.</li>
+  <li>Mit <code>cd</code>, dann _Leerzeichen_ und _Ordnername_ kannst du in einen Unterordner wechseln.</li>
+  <li>Mit <code>cd</code>, dann _Leerzeichen_ und einem Pfad kann man direkt in den gewünschten Ordner wechseln.</li>
+  <li>Mit <code>cd..</code> kann man eine Ordnerebene höher wechseln.</li>
   </ul>
 </details>
 <h4>Beispiel:</h4>
