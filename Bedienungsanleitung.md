@@ -20,7 +20,7 @@ Das Projekt <i>Paschta</i> basiert auf dem Dialogentwickler DialogOS. Diese Prog
 
 <a name=Client><h3>Den Client starten</h3></a>
 
-- #Das Repository herunterladen#. Der <i>Paschta</i>-Ordner muss sich in einem Unterverzeichnis von <code>C:\</code> befinden.
+- #Das Repository herunterladen#. Der <i>Paschta</i>-Ordner muss sich in einem Unterverzeichnis von <code>C:\\</code> befinden.
 - In der Kommandozeile in den Ordner navigieren (dafür auf Windows <i>cmd.exe</i> verwenden oder in der <i>PowerShell</i> zuerst ```cmd``` eingeben).
 - ```gradlew runClient``` eingeben und die ```Enter```-Taste drücken.
 - Warten, bis ```new state: CONNECTING```angezeigt wird.
