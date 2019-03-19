@@ -1,22 +1,24 @@
-<br>
+<h2>Übersicht</h2>
+<a href=#Aufbau>Aufbau und Funktionen des Dialogs</a>
+<a href=#DialogOS>Installation von DialogOS</a>
+<a href=#Client>Den Client starten</a>
+<a href=#Dialog>Den Dialog starten</a>
 
-Readme + Grundsätzliche Funktionsweise näher erläutern = kurzer Abriss: was kann der Dialog, wofür braucht man ihn?
 
-<br>
-<br>
-#Funktionsweise
-<br>
+<a name=Aufbau><h3>Aufbau und Funktionen des Dialogs</h3></a>
+Unser Projekt setzt sich zusammen aus einem DialogOS-Dialog und einem Client. Für die Verwendung des sprachgsteuerten Kochbuchs muss zunächst der Client gestartet werden, dann kann der Dialog ausgeführt werden. <br>
+Zuerst öffnet sich eine Eingabezeile, in der man die URL eines Rezeptes auf <code>chefkoch.de</code> eingeben kann. Der Dialog bestätigt das Laden des Rezepts. Dann kann man die Mengenangaben des Rezeptes umrechnen lassen. Als letzter Teil der Einleitung erhält der Benutzer die Möglichkeit, sich die Funktionsweise des Dialogs genauer erklären zu lassen. Man kann jederzeit auf diesen Hilfedialog zurückkehren. <br>
+Im Hauptteil des Dialogs kann der Nutzer nach verschiedenen Informationen fragen. Dazu gehören eine Auflistung der Zutaten, sowie das Erstellen eines Einkaufszettels. Außerdem kann man auch nach einzelnen Zutaten fragen. Beispielsweise kann der Dialog auf Fragen der Form <i>"Wie viel [Zutat xy] brauche ich?"</i> oder <i>"Brauche ich [Zutat xy]?"</i> antworten. Ferner können die Zubereitungsanleitung und weitere Informationen wie Koch- oder Arbeitszeit, Angaben zu den Kalorien oder der Schwierigkeitsgrad abgefragt werden. <br>
+Beim Beenden des Dialogs fragt das Dialogsystem zur Sicherheit nach, ob man wirklich beenden möchte.
+
+<a name=DialogOS><h3>Installation von DialogOS</h3></a>
 Das Projekt <i>Paschta</i> basiert auf dem Dialogentwickler DialogOS. Diese Programm realisiert Dialoge als Automaten mit verschiedenen Knoten für verschiedene Funktionalitäten. DialogOS ist so konzipiert, dass auch unerfahrene Nutzer leicht einfache Dialogsysteme entwickeln können. Gleichzeitig bietet es fortgeschritteneren Nutzern, viele Möglichkeiten, auch komplexe ##Dialoge zu entwerfen. <br>
-<a href= "https://www.dialogos.app/de/index.html">Mehr Informationen</a>.
-<br>
-
-<h3>DialogOs installieren</h3>
-
+<a href= "https://www.dialogos.app/de/index.html">Mehr Informationen</a>. <br>
 - Für die Verwendung von DialogOS werden Java und JRE vorausgesetzt. Die Installationsdateien können beispielsweise <a href="https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html">hier</a> heruntergeladen werden. <br>
 <u>Hinweis</u>: Falls nicht die aktuelle Java-Version installiert ist, muss Java möglicherweise neu installiert werden. Ein Update genügt unter Umständen nicht.
 - DialogOS selbst kann <a href= "https://www.dialogos.app/de/index.html">hier</a> heruntergeladen werden. Bei der Installation kann man auswählen, welche Plugins im Programm #installiert werden sollen. Die vorangewählten Plugins genügen für die Ausführung von <i>Paschta</i>.
 
-<h3>Den Client starten</h3>
+<a name=Client><h3>Den Client starten</h3></a>
 
 - #Das Repository herunterladen#. Der <i>Paschta</i>-Ordner muss sich in einem Unterverzeichnis von <code>C:\</code> befinden.
 - In der Kommandozeile in den Ordner navigieren (dafür auf Windows <i>cmd.exe</i> verwenden oder in der <i>PowerShell</i> zuerst ```cmd``` eingeben).
@@ -37,7 +39,7 @@ Das Projekt <i>Paschta</i> basiert auf dem Dialogentwickler DialogOS. Diese Prog
   <img src="https://user-images.githubusercontent.com/36304889/52163374-64abf980-26e1-11e9-9c77-4f097fdb6837.JPG"></img>
   </details>
 
-<h3>Den Dialog starten</h3>
+<a name=Dialog><h3>Den Dialog starten</h3></a>
 <ul>
   <li>Den Dialog <code>kochbuch_ohne_liste.dos</code> im Ordner <i>Dialoge</i> auswählen öffnen. 
 <br>
@@ -46,16 +48,13 @@ Wir empfehlen, den Dialog aus dem Programm heraus zu öffnen. Alternativ kann ma
 <li>Im oberen Bereich des Fensters auf <code>Ausführen</code> klicken, um den Dialog zu starten.<br>
 <img src="https://user-images.githubusercontent.com/36304889/52163474-cde03c80-26e2-11e9-8038-39111c5a537e.JPG"></li>
 <li>Wir empfehlen, ein Blootooth-Headset zu benutzten, um den Dialog optimal zu benutzen.</li>
-(<li>In <code>kochbuch_mit_liste.dos</code> muss im Scriptknoten <i>"Zutatenliste einlesen"</i> (hellblau, markiert mit einer roten Notiz) der Dateipfad für die Datei <code>Zutatenliste.txt</code> in der ersten Zeile ausgebessert werden. Dabei müssen Slashes (<code>/</code>), keine Backslashes (<code>\</code>) verwendet werden!</li>)
+<li>(In <code>kochbuch_mit_liste.dos</code> muss im Scriptknoten <i>"Zutatenliste einlesen"</i> (hellblau, markiert mit einer roten Notiz) der Dateipfad für die Datei <code>Zutatenliste.txt</code> in der ersten Zeile ausgebessert werden. Dabei müssen Slashes (<code>/</code>), keine Backslashes (<code>\</code>) verwendet werden!)</li>
 </ul>
 
 
-### Feedback geben
--	Probleme, Wünsche, Anregungen, Fragen! Es soll Spaß machen, mit dem Dialog zu kochen. Es soll einfach und intuitiv sein.
--	Sei gnadenlos! Je mehr Input wir bekommen, desto mehr Potential hat das Gesamtergebnis.
-<!-- - <a href="https://github.com/dialogos-saar18/Paschta/issues/new">Hier</a> kannst du uns schreiben.-->
 
-
+<br>
+<br>
 Autor: Theresa Schmidt
 
 
