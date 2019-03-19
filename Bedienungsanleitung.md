@@ -1,8 +1,8 @@
-<h2>Übersicht</h2>
-<a href=#Aufbau>Aufbau und Funktionen des Dialogs</a>
-<a href=#DialogOS>Installation von DialogOS</a>
-<a href=#Client>Den Client starten</a>
-<a href=#Dialog>Den Dialog starten</a>
+<h3>Übersicht</h3>
+<a href=#Aufbau>Aufbau und Funktionen des Dialogs</a><br>
+<a href=#DialogOS>Installation von DialogOS</a><br>
+<a href=#Client>Den Client starten</a><br>
+<a href=#Dialog>Den Dialog starten</a><br>
 
 
 <a name=Aufbau><h3>Aufbau und Funktionen des Dialogs</h3></a>
