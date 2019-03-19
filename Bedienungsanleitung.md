@@ -4,13 +4,16 @@ Readme + Grundsätzliche Funktionsweise näher erläutern = kurzer Abriss: was k
 
 <br>
 <br>
+#Funktionsweise
 <br>
+Das Projekt <i>Paschta</i> basiert auf dem Dialogentwickler DialogOS. Diese Programm realisiert Dialoge als Automaten mit verschiedenen Knoten für verschiedene Funktionalitäten. DialogOS ist so konzipiert, dass auch unerfahrene Nutzer leicht einfache Dialogsysteme entwickeln können. Gleichzeitig bietet es fortgeschritteneren Nutzern, viele Möglichkeiten, auch komplexe ##Dialoge zu entwerfen. <br>
+<a href= "https://www.dialogos.app/de/index.html">Mehr Informationen</a>.
 <br>
 
 ### DialogOs installieren
-- Voraussetzung Java und JRE; Download beispielsweise <a href="https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html">hier</a>.
-<br>Falls nicht die aktuelle Java-Version installiert ist, muss Java möglicherweise neu installiert werden. Ein Update ist scheinbar nicht genug.
-- <a href= "https://www.dialogos.app/de/index.html">Hier</a> kann man DialogOS herunterladen.
+- Für die Verwendung von DialogOS werden Java und JRE vorausgesetzt. Die Installationsdateien können beispielsweise <a href="https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html">hier</a> heruntergeladen werden. <br>
+<u>Hinweis</u>: Falls nicht die aktuelle Java-Version installiert ist, muss Java möglicherweise neu installiert werden. Ein Update genügt unter Umständen nicht.
+- DialogOS selbst kann <a href= "https://www.dialogos.app/de/index.html">hier</a> heruntergeladen werden.
 - Bei „Select Components“ alles anwählen.
 
 ### Den Client starten
@@ -48,3 +51,6 @@ Readme + Grundsätzliche Funktionsweise näher erläutern = kurzer Abriss: was k
 -	Probleme, Wünsche, Anregungen, Fragen! Es soll Spaß machen, mit dem Dialog zu kochen. Es soll einfach und intuitiv sein.
 -	Sei gnadenlos! Je mehr Input wir bekommen, desto mehr Potential hat das Gesamtergebnis.
 <!-- - <a href="https://github.com/dialogos-saar18/Paschta/issues/new">Hier</a> kannst du uns schreiben.-->
+
+
+Autor: Theresa Schmidt
