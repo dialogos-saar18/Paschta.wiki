@@ -4,3 +4,13 @@ Aussprachewörterbücher
 ## Strukturierung
 
 ## Technik und Software
+
+**Client vs Plugin**
+
+**Jython**
+
+**Grammatiken**
+
+**Aussprache(wörterbücher)**
+
+**Suchen nach Zutaten** 
