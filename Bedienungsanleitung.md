@@ -45,7 +45,7 @@ Das Projekt <i>Paschta</i> basiert auf dem Dialogentwickler DialogOS. Diese Prog
   <li>Den Dialog <code>kochbuch_ohne_liste.dos</code> im Ordner <i>Dialoge</i> auswählen öffnen. 
 <br>
 Wir empfehlen, den Dialog aus dem Programm heraus zu öffnen. Alternativ kann man den Dialog auch per Doppelklick auf die Datei öffnen.
-<div style="float:left;"><img src="https://user-images.githubusercontent.com/36304889/54613668-647e7800-4a5b-11e9-8a9d-9c09eb265640.png" alt="Dialog mit DialogOS öffnen" height="260"></img>   <img src="https://user-images.githubusercontent.com/36304889/54614106-26ce1f00-4a5c-11e9-8565-6fc25eba009a.png" alt="Dialog aus DialogOS öffnen" height="260"></img></div></li>
+<div style="float:left;"><img src="https://user-images.githubusercontent.com/36304889/54613668-647e7800-4a5b-11e9-8a9d-9c09eb265640.png" alt="Dialog mit DialogOS öffnen" height="240"></img>   <img src="https://user-images.githubusercontent.com/36304889/54614106-26ce1f00-4a5c-11e9-8565-6fc25eba009a.png" alt="Dialog aus DialogOS öffnen" height="240"></img></div></li>
 <li>Im oberen Bereich des Fensters auf <code>Ausführen</code> klicken, um den Dialog zu starten.<br>
 <img src="https://user-images.githubusercontent.com/36304889/52163474-cde03c80-26e2-11e9-8038-39111c5a537e.JPG"></li>
 <li>Wir empfehlen, ein Blootooth-Headset zu benutzten, um den Dialog optimal zu benutzen.</li>
