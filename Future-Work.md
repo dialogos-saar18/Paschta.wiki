@@ -1,7 +1,14 @@
 Die aktuelle Version von Paschta bietet bereits die grundlegenden Funktionen, die ein Dialogsystem für die Zubereitung von Rezepten zur Verfügung stellen sollte. Das Programm bietet dem Benutzer die Möglichkeit, alle wichtigen Informationen, die während dem Kochen benötigt werden, wie u.a. die Zutatenmengen und die Arbeitsschritte, zu erfragen und sie sich vorlesen zu lassen, ohne dass die Notwendigkeit besteht, die Arbeit zu unterbrechen um sich die Hände zu waschen. Es handelt sich bei Paschta also bereits um ein funktionstüchtiges "sprechendes Kochbuch", das bereits zur Unterstützung beim Kochen genutzt werden kann. 
 
 Gleichzeitig hat unser Programm auch viel Potenzial für Erweiterungen, die es dem Benutzer erlauben würden, Paschta noch einfacher und vielfältiger verwenden zu können.   
-Bei den meistern der hier aufgeführten Erweiterungen handelt es sich um Funktionalitäten, die die Arbeit mit Paschta für den Benutzer noch attraktiver machen könnten.  Für die nächste Version des Programms stehen jedoch auch noch 2 Änderungen an, die notwendig sind, um Paschta, mit seinen aktuellen Funktionalitäten, vollständig nutzen zu können (siehe wichtige Erweiterungen).
+Bei den meistern der hier aufgeführten Erweiterungen handelt es sich um Funktionalitäten, die die Arbeit mit Paschta für den Benutzer noch attraktiver machen könnten.  Für die nächste Version des Programms stehen jedoch auch noch 2 Änderungen an, die notwendig sind, um Paschta, mit seinen aktuellen Funktionalitäten, vollständig nutzen zu können (siehe [Wichtige Erweiterungen](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#wichtige-erweiterungen)).
+
+### Übersicht
+[Wichtige Erweiterungen](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#wichtige-erweiterungen)
+[Benutzerprofile](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#benutzerprofile)
+[Zutateninfos](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#zutateninfos)
+[Mehrere Rezepte](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#mehrere-rezepte)
+[Suchanfragen](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#suchanfragen)
 
 ### Wichtige Erweiterungen
 
@@ -37,7 +44,7 @@ Mit dieser Erweiterung bekommt der Benutzer die Möglichkeit, wenn er z.B. vorge
 
 ![Abb 2: Suchergenis für Guter Heinrich](https://user-images.githubusercontent.com/36165516/54492836-3158af00-48ca-11e9-9ec9-8feb5f339a90.png)
 
-### mehrere Rezepte 
+### Mehrere Rezepte 
 
 Bei der aktuellen Version von Paschta muss man direkt zu Beginn auswählen, für welches Rezept man das Programm verwenden möchte. Im weiteren Verlauf des Dialogs gibt es keine Möglichkeit mehr, das Rezept zu ändern. Möchte man ein neues Gericht kochen, muss auch Paschta neu gestartet werden. In der Praxis kommt es jedoch auch häufiger vor, dass man mehrere Gerichte parallel zubereiten möchte, z.B. wenn man ein ganzes Menü kocht. 
 
