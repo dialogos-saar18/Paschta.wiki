@@ -3,9 +3,9 @@ Aussprachewörterbücher
 
 Bei der Umsetzung unserer Idee eines sprechenden Kochbuchs in die Praxis, stellten sich uns einige, mal mehr mal weniger große, Herausforderungen. Bei den Herausforderungen handelte es sich sowohl um technische Probleme, die es zu lösen galt, als auch um Fragen bezüglich des genauen Aufbaus unseres Dialogsystems. 
 
-## Strukturierung
+### Strukturierung
 
-## Technik und Software
+### Technik und Software
 
 **Client vs. Plugin**  
 Zu Beginn unseres Projekts standen wir vor der Frage, in welcher Form ob wir unser Programm in Form eines Clients oder eines Plugins für Dialogos schreiben sollten. Der Vorteil eines Plugins ist, dass es benutzerfreundlicher ist, da es im Gegensatz zum Client nicht extra gestartet werden muss, sondern direkt in Dialogos eingebunden ist. Eigentlich ist ein Plugin die "schönere" Variante, da es in Dialogos dann sogar einen extra Knoten für Paschta geben würde. Der Nachteil eines Plugins war unserer Meinung jedoch, dass wir uns dafür zuerst hätten Java aneignen müssen. Die Zeit, die wir in das Lernen von Java hätten investieren müssen, konnten wir so bereits in die Entstehung unseres Projekts stecken, da der Client in Jython implementiert werden konnte. Einen Vorteil des Clients sahen wir auch vor allem darin, dass der Client, wenn er einmal gestartet wurde, die ganze Zeit im Hintergrund weiterläuft. Das bot uns die Möglichkeit, zu Beginn des Dialogs ein Objekt der Klasse Rezept zu erzeugen, das für den kompletten Dialog bestehen bleibt und den aktuellen Zustand (z.B. Arbeitsschritt) speichert. Zudem waren wir auf diese Weise nicht abhängig, von den in Dialogos verfügbaren Variablen Typen, sondern konnten für die interne Repräsentation des Rezepts und der enthaltenen Informationen alle in Python verfügbaren Typen verwenden. 
