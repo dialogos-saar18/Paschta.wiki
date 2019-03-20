@@ -1,6 +1,3 @@
-Aussprachewörterbücher 
- '-> z.B. Rezeptsuche nicht wirklich möglich, da der Spracherkenner nur das erkennt, was in der Grammatik steht (=> riesige Grammatik / Lexikon nötig, Benutzernamen quasi unmöglich)
-
 Bei der Umsetzung unserer Idee eines sprechenden Kochbuchs in die Praxis, stellten sich uns einige, mal mehr mal weniger große, Herausforderungen. Bei den Herausforderungen handelte es sich sowohl um technische Probleme, die es zu lösen galt, als auch um Fragen bezüglich des genauen Aufbaus unseres Dialogsystems. 
 
 ### Strukturierung
@@ -45,3 +42,5 @@ Eine Herausforderung bei der Frage nach Zutaten, die wir nicht lösen konnten, b
 Bei Gerichten und Zutaten trifft man häufig auf Namen aus anderen Sprachen. Da der Spracherkenner aber immer nur für eine Sprache, in unserem Fall Deutsch, funktioniert, ist es sehr unwahrscheinlich, dass alle in Rezepten vorkommende Zutaten im Aussprachewörterbuch des Spracherkenners vorhanden sind. Es gibt bei Dialogos die Möglichkeit, neue Einträge ins Aussprachewörterbuch hinzuzufügen, wie wir es für Einkaufsliste und Einkaufszettel gemacht haben. Das Wörterbuch aber von Hand um mögliche exotische Zutaten zu erweitern würde in der Praxis viel zu viel Aufwand bedeuten. Da wir jedoch keine andere Lösung hatten, kann der Spracherkenner aktuell nur mit Zutaten umgehen, die bereits in seinem Wörterbuch stehen. 
 
 Auch die Sprachsynthese hat Probleme bei der Aussprache vieler Begriffe. Allerdings führt dies, im Gegensatz zum Problem beim Spracherkenner, nicht dazu, dass der Dialog unter Umständen nicht richtig funktioniert. Stattdessen rufen die Probleme der Sprachsynthese mit der Aussprache beim Benutzer eher ein Schmunzeln hervor oder lassen die Frage aufkommen, ob mit "Schampi" wohl Scampi gemeint sind oder doch eher Champignons. Und ohne die Fehler in der Aussprache hätte unser Programm wohl auch nie seinen Namen bekommen. 
+
+Autor: Katharina Stein
