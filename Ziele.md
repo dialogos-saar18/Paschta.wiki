@@ -20,9 +20,5 @@ Des Weiteren muss der #Aufbau/Verlauf des Dialogs logisch sein und zum Anwenduns
 Natürliche Sprache ist sehr vielfältig. Eine große Bandbreite an Formulierungen, die der Dialog verstehen kann, machen das Programm zugänglicher. Der Nutzer soll nicht zuerst lernen müssen, welche Befehle das System verarbeiten kann. Stattdessen ist es wichtig, dass der Nutzer seine Fragen und Befehle frei gestalten kann. Dies ermöglicht ein #ungezwungenes natürlichsprachliches Erlebnis. Für die Zusammenstellung der möglichen Spracheingaben sind Usertests besonders wichtig, da so mehr als nur der #Wortschatz der beteiligten Programmierer in Betracht gezogen werden kann. <br>
 Manche Funktionen des Dialogs erfordern sorgfältigeres Grounding als andere. Beispielsweise beim Beenden des Dialogs ist eine Nachfrage durchaus sinnvoll. Übertriebenes Grounding hingegen wirkt ebenso wie überflüssige Erklärungen #lästig und sollte daher vermieden werden. 
 
-<h3>Auch praxistauglich</h3>
-Schließlich #war/ist es uns wichtig, dass unser Projekt gerechtfertigt ist. Das bedeutet, es muss Bedarf dafür vorhanden sein, es muss zugänglich und benutzbar sein und es muss im Praxistest auf positive Resonanz stoßen. Als Prototyp ist unser Projekt überzeugend. Da der Bedarf definitiv gegeben ist, lohnt es sich, das Projekt noch benutzerfreundlicher zu gestalten (siehe auch #[[Future work]]).
-
-<h3>Fazit</h3>
-Erreicht? Wie? Warum nicht?
-#diesen Punkt auf die anderen drei verteilen?
+<h3>Praxisbezug</h3>
+Schließlich #war/ist es uns wichtig, dass unser Projekt gerechtfertigt ist. Das bedeutet, es muss Bedarf dafür vorhanden sein, es muss zugänglich und benutzbar sein und es muss im Praxistest auf positive Resonanz stoßen. Als Prototyp ist unser Projekt #überzeugend. Da der Bedarf definitiv gegeben ist, lohnt es sich, das Projekt noch benutzerfreundlicher zu gestalten  und mehr Funktionen hinzuzufügen(siehe auch #[[Future work]]).
