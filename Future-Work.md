@@ -4,7 +4,7 @@ Gleichzeitig hat unser Programm auch viel Potenzial für Erweiterungen, die es d
 Bei den meistern der hier aufgeführten Erweiterungen handelt es sich um Funktionalitäten, die die Arbeit mit _Paschta_ für den Benutzer noch attraktiver machen könnten.  Für die nächste Version des Programms stehen jedoch auch noch 2 Änderungen an, die notwendig sind, um _Paschta_, mit seinen aktuellen Funktionalitäten, vollständig nutzen zu können (siehe [Wichtige Erweiterungen](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#wichtige-erweiterungen)).
 
 ### Übersicht
-[Wichtige Erweiterungen](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#wichtige-erweiterungen)  
+[Wichtige Erweiterungen](#wichtige-erweiterungen)  
 [Benutzerprofile](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#benutzerprofile)  
 [Zutateninfos](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#zutateninfos)  
 [Mehrere Rezepte](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#mehrere-rezepte)  
