@@ -9,7 +9,7 @@ Bei den meistern der hier aufgeführten Erweiterungen handelt es sich um Funktio
 [Zutateninfos](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#zutateninfos)  
 [Mehrere Rezepte](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#mehrere-rezepte)  
 [Suchanfragen](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#suchanfragen)  
-[Benutzerfreundlichkeit verbessern](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#benutzerfreundlichkeit-verbessern)
+[Benutzerfreundlichkeit verbessern](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#benutzerfreundlichkeit-verbessern)  
 [Fazit](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#fazit)
 
 ### Wichtige Erweiterungen
