@@ -3,7 +3,7 @@ Die aktuelle Version von Paschta bietet bereits die grundlegenden Funktionen, di
 Gleichzeitig hat unser Programm auch viel Potenzial für Erweiterungen, die es dem Benutzer erlauben würden, Paschta noch einfacher und vielfältiger verwenden zu können.   
 Bei den meistern der hier aufgeführten Erweiterungen handelt es sich um Funktionalitäten, die die Arbeit mit Paschta für den Benutzer noch attraktiver machen könnten.  Für die nächste Version des Programms stehen jedoch auch noch 2 Änderungen an, die notwendig sind, um Paschta, mit seinen aktuellen Funktionalitäten, vollständig nutzen zu können (siehe wichtige Erweiterungen).
 
-## Wichtige Erweiterungen
+### Wichtige Erweiterungen
 
 Wie unter [[Herausforderungen und Lösungen]] beschrieben, ist es uns bisher noch nicht gelungen, eine umfangreiche Liste mit Zutaten in die dynamische Grammatik des Spracherkenners zu integrieren. Diese Erweiterung ist für allem für die "contains" Funktion (also die Möglichkeit, zu erfragen ob eine bestimmte Zutat benötigt wird) essentiell. Auch für die Rezeptsuche (siehe unten) ist es notwendig, dass der Spracherkenner die Namen von Zutaten und Gerichten verstehen und verarbeiten kann. Daher steht es im Vordergrund, dieses Problem in Zukunft zu lösen. 
 
@@ -13,7 +13,7 @@ Das Programm würde dann so abgeändert werden, dass der Benutzer auf die Frage 
 
 ![Abb 1: Rezepte mit Zutatenaufteilung](https://user-images.githubusercontent.com/36165516/54492862-6238e400-48ca-11e9-99ad-7cb6377692ef.png)
 
-## Benutzerprofile
+### Benutzerprofile
 
 Eine sehr praktische Erweiterung, die ihrerseits viele Möglichkeiten für zusätzliche Funktionalitäten bietet, ist das Anlegen von Benutzerprofilen. 
 
@@ -29,7 +29,7 @@ Immer wieder kommt es vor, dass man ein Rezept für ein neues Gericht ausprobier
 
 Das Abspeichern bereits gekochter Rezepte im Benutzerprofil bietet außerdem die Möglichkeit, auch individuelle Änderungen, die man gemacht hat, festzuhalten. Viele kennen das Problem, dass man ein Rezept abändert und beim nächsten Mal nicht mehr genau weiß, was genau man anders gemacht hat. Wir werden es dem Benutzer ermöglichen, diese Änderungen abzuspeichern, so dass beim Auswählen eines Rezepts das Programm nachfragt, ob das Originalrezept oder die abgeänderte Version gewünscht ist. 
 
-## Zutateninfos
+### Zutateninfos
 
 Immer mal wieder kommt es beim Kochen vor, dass im Rezept eine Zutat erwähnt wird, von der man noch nie gehört hat oder nicht weiß, um was es sich dabei handelt. Deshalb wäre es praktisch, wenn Paschta eine Art "Nachschlagefunktion" anbieten würde. Diese wird so voraussichtlich so realisiert werden, dass sich bei Nachfrage des Benutzers der Browser öffnet und die Suchergebnisse für die unbekannte Zutat anzeigt oder direkt z.B. den entsprechenden Wikipedia öffnet. 
 
@@ -37,7 +37,7 @@ Mit dieser Erweiterung bekommt der Benutzer die Möglichkeit, wenn er z.B. vorge
 
 ![Abb 2: Suchergenis für Guter Heinrich](https://user-images.githubusercontent.com/36165516/54492836-3158af00-48ca-11e9-9ec9-8feb5f339a90.png)
 
-## mehrere Rezepte 
+### mehrere Rezepte 
 
 Bei der aktuellen Version von Paschta muss man direkt zu Beginn auswählen, für welches Rezept man das Programm verwenden möchte. Im weiteren Verlauf des Dialogs gibt es keine Möglichkeit mehr, das Rezept zu ändern. Möchte man ein neues Gericht kochen, muss auch Paschta neu gestartet werden. In der Praxis kommt es jedoch auch häufiger vor, dass man mehrere Gerichte parallel zubereiten möchte, z.B. wenn man ein ganzes Menü kocht. 
 
@@ -51,7 +51,7 @@ B: Wie geht es weiter?
 
 Der Vorteil ist vor allem, dass Ruhezeiten oder Kochzeiten, in denen man nicht weiterarbeiten kann, dazu nutzen kann mit einem anderen Rezept fortzufahren. Anstatt aber den Dialog abbrechen zu müssen und dann beim erneuten Starten wieder zu dem Schritt, an dem man aufgehört hat, zurückkehren zu müssen, kann man einfach zwischen den Rezepten wechseln und genau an der Stelle, an der man aufgehört hat, weiter machen. 
 
-## Suchanfragen
+### Suchanfragen
 
 Zu unseren ursprünglichen Zielen gehörte auch, eine Rezeptsuche über Sprachbefehl anzubieten. Auch wenn wir diese sowohl aus zeitlichen Gründen als auch aus der Überlegung heraus, wie hilfreich eine Suche per Dialogsystem sei, nicht umgesetzt haben, steht sie noch auf unserer Liste der zukünftigen Erweiterungen. Denn auch wenn man ein sprechendes Kochbuch nicht primär dazu nutzen wird, ein Rezept zu suchen, sondern eher für ein bereits ausgewähltes Rezept, so könnte die Rezeptsuche unter bestimmten Umständen durchaus von Nutzen sein. Folgender Beispielausschnitt eines Dialogs wird dann möglich sein:
 
@@ -63,12 +63,12 @@ S: Die ersten 5 Rezepte für Hähnchen, Zitrone und Nudeln sind:
 S: Welches der Rezepte möchtest du gerne kochen oder möchtest du die nächsten 5 Ergebnisse hören?  
 
 
-## Benutzerfreundlichkeit verbessern
+### Benutzerfreundlichkeit verbessern
 
 Derzeit ist Paschta nur als Client für Dialogos verfügbar. Dies hat den kleinen Nachteil, dass der Client zusätzlich zu Dialogos extra über die Kommandozeile gestartet werden muss. Um die Benutzerfreundlichkeit zu verbessern planen wir deshalb, ein Plugin für Paschta zu implementieren, sodass das zusätzliche Starten des Clients in Zukunft wegfällt. 
 
 Außerdem ist geplant, einen Alexa Skill für Paschta bereitzustellen, damit unser Programm noch komfortabler über Alexa genutzt werden kann. 
 
-## Fazit
+### Fazit
 
 Obwohl auch die aktuelle Version von Paschta schon funktionstüchtig ist und als Unterstützung beim Kochen genutzt werden kann, bieten sich noch viele Möglichkeiten, Paschta zu erweitern, um den Benutzer optimal zu unterstützen. 
