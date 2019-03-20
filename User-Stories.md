@@ -1,5 +1,4 @@
-#Verweis auf Bens Video (in Ppt)  
-#Welchen Umrechnen-Dialog?  
+#Verweis auf Bens Video (in Ppt)   
 #Reihenfolge? -> chronologisch oder nach Relevanz?  
 #beim Umrechnen den Teil mit den Zwiebeln und/oder den Zwischenteil zwischen Umrechnung und Zwiebeln weglassen?
 
