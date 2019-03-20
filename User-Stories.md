@@ -1,6 +1,16 @@
-<p>#Verweis auf Bens Video (in Ppt)
+#Verweis auf Bens Video (in Ppt)  
+#Welchen Umrechnen-Dialog?  
+#Reihenfolge? -> chronologisch oder nach Relevanz?
 
-<h3>Umrechenen (nach Zutat)</h3>
+
+<h3>Übersicht</h3>
+<a href=#Zutaten-und-Einkaufszettel>Zutaten und Einkaufszettel</a>  <br>
+<a href=#Während-der-Zubereitung>Während der Zubereitung</a>  <br>
+<a href=#Schnell-zum-Hauptdialog>Schnell zum Hauptdialog</a>  <br>
+<a href=#Hilfedialog>Hilfedialog</a>  <br>
+<a href=#Umrechnen-nach-Zutat>Umrechnen (nach Zutat)</a>  <br>
+
+<h3>Umrechnen (nach Zutat)</h3>
 <p>Ich möchte meinen Geburtstag feiern. Da viele Gäste kommen, möchte ich eine große Menge Chili kochen. Ich weiß nicht genau, wie viele Besucher, aber aus Erfahrung weiß ich, dass eineinhalb Kilo Hackfleisch in etwa dem Hunger meiner Gäste entspricht.
 </p>
 S: <i>Ich habe das Rezept für „Chili con carne mit viererlei Chili - Sorten und Schokolade von Gibsonmann“ geladen. Das Rezept ist auf vier Personen ausgelegt. Möchtest du die Mengenangaben ändern?</i><br>
@@ -18,7 +28,7 @@ S: <i>Du brauchst zwei Zwiebel(n).  </i><br>
 
 
 bzw.  
-<h3>Umrechenen (nach Zutat)</h3>
+<h3>Umrechnen (nach Zutat)</h3>
 <p>Ich möchte meinen Geburtstag feiern. Da viele Gäste kommen, möchte ich eine große Menge Chili kochen. Ich weiß nicht genau, wie viele Besucher, aber aus Erfahrung weiß ich, dass eineinhalb Kilo Hackfleisch in etwa dem Hunger meiner Gäste entspricht.  </p>
 S: <i>Das Rezept ist auf vier Personen ausgelegt. Möchtest du die Mengenangaben ändern?  </i><br>
 U: <i>Ja, bitte.  </i><br>
