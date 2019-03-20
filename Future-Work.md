@@ -72,3 +72,5 @@ Außerdem ist geplant, einen Alexa Skill für Paschta bereitzustellen, damit uns
 ### Fazit
 
 Obwohl auch die aktuelle Version von Paschta schon funktionstüchtig ist und als Unterstützung beim Kochen genutzt werden kann, bieten sich noch viele Möglichkeiten, Paschta zu erweitern, um den Benutzer optimal zu unterstützen. 
+
+Autor: Katharina Stein
