@@ -1,6 +1,7 @@
 #Verweis auf Bens Video (in Ppt)  
 #Welchen Umrechnen-Dialog?  
-#Reihenfolge? -> chronologisch oder nach Relevanz?
+#Reihenfolge? -> chronologisch oder nach Relevanz?  
+#beim Umrechnen den Teil mit den Zwiebeln und/oder den Zwischenteil zwischen Umrechnung und Zwiebeln weglassen?
 
 
 <h3>Übersicht</h3>
@@ -11,36 +12,20 @@
 <a href=#Umrechnen-nach-Zutat>Umrechnen (nach Zutat)</a>  <br>
 
 <h3>Umrechnen (nach Zutat)</h3>
-<p>Ich möchte meinen Geburtstag feiern. Da viele Gäste kommen, möchte ich eine große Menge Chili kochen. Ich weiß nicht genau, wie viele Besucher, aber aus Erfahrung weiß ich, dass eineinhalb Kilo Hackfleisch in etwa dem Hunger meiner Gäste entspricht.
+<p>Ich möchte meinen Geburtstag feiern. Da viele Gäste kommen, möchte ich eine große Menge Chili kochen. Ich weiß nicht genau, wie viele Besucher, aber aus Erfahrung weiß ich, dass 800g Hackfleisch in etwa dem Hunger meiner Gäste entspricht.
 </p>
 S: <i>Ich habe das Rezept für „Chili con carne von fischle71“ geladen. Das Rezept ist auf vier Portionen ausgelegt. Möchtest du die Mengenangaben ändern?</i><br>
 U: <i>Ja, bitte.</i><br>
 S: <i>Für wie viele Personen oder für welche Menge einer Zutat möchtest du kochen?  </i><br>
-U: <i>Ich möchte für 800 Gramm Hackfleisch kochen.  </i><br>
+U: <i>Ich möchte für 800g Hackfleisch kochen.  </i><br>
 S: <i>Möchtest du das Rezept für 800 Gramm Hackfleisch, gemischtes umrechnen?  </i><br>
 U: <i>Richtig.  </i><br>
 S: <i>Die Mengenangaben wurden umgerechnet. Möchtest du direkt loslegen oder hättest du gerne Hilfe, um zu erfahren, wie du das Kochbuch verwenden kannst?  </i><br>
 U: <i>Weiter.  </i><br>
 S: <i>Was kann ich für dich tun?  </i><br>
 U: <i>Wie viele Zwiebeln brauche ich?   </i><br>
-S: <i>Du brauchst zwei Zwiebel(n).  </i><br>
-(Im Rezept stehen 750g Hackfleisch und eine Zwiebel.)  
-
-
-bzw.  
-<h3>Umrechnen (nach Zutat)</h3>
-<p>Ich möchte meinen Geburtstag feiern. Da viele Gäste kommen, möchte ich eine große Menge Chili kochen. Ich weiß nicht genau, wie viele Besucher, aber aus Erfahrung weiß ich, dass eineinhalb Kilo Hackfleisch in etwa dem Hunger meiner Gäste entspricht.  </p>
-S: <i>Das Rezept ist auf vier Personen ausgelegt. Möchtest du die Mengenangaben ändern?  </i><br>
-U: <i>Ja, bitte.  </i><br>
-S: <i>Für wie viele Personen oder für welche Menge einer Zutat möchtest du kochen?  </i><br>
-U: <i>Ich möchte für eins Komma fünf Kilo Hackfleisch kochen.  </i><br>
-S: <i>Möchtest du das Rezept für eins Komma fünf Kilogramm Hackfleisch umrechnen?  </i><br>
-U: <i>Richtig.  </i><br>
-S: <i>Die Mengenangaben wurden umgerechnet.( [...]  </i><br>
-U: <i>Wie viele Zwiebeln brauche ich?   </i><br>
-S: <i>Du brauchst zwei Zwiebel(n).  </i><br>
-(Im Rezept stehen 750g Hackfleisch und eine Zwiebel.) ) 
-
+S: <i>Du brauchst zwei Punkt null Zwiebeln.  </i><br>
+(Im Rezept stehen 400g Hackfleisch und eine Zwiebel.)  
 
 <h3>Hilfedialog (unerfahrener User)</h3>  
 <p>Ich probiere den Dialog zum ersten Mal aus und weiß noch nicht wirklich, wie ich ihn verwenden kann. Ich habe mir den Hilfedialog schon angehört und bin jetzt wieder im Hauptdialog. Ich möchte gerne die Zusatzinformationen abfragen, kann mich aber nicht mehr erinnern, welche Informationen im Dialog gespeichert wurden. </p>
