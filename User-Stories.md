@@ -13,11 +13,11 @@
 <h3>Umrechnen (nach Zutat)</h3>
 <p>Ich möchte meinen Geburtstag feiern. Da viele Gäste kommen, möchte ich eine große Menge Chili kochen. Ich weiß nicht genau, wie viele Besucher, aber aus Erfahrung weiß ich, dass eineinhalb Kilo Hackfleisch in etwa dem Hunger meiner Gäste entspricht.
 </p>
-S: <i>Ich habe das Rezept für „Chili con carne mit viererlei Chili - Sorten und Schokolade von Gibsonmann“ geladen. Das Rezept ist auf vier Personen ausgelegt. Möchtest du die Mengenangaben ändern?</i><br>
+S: <i>Ich habe das Rezept für „Chili con carne von fischle71“ geladen. Das Rezept ist auf vier Portionen ausgelegt. Möchtest du die Mengenangaben ändern?</i><br>
 U: <i>Ja, bitte.</i><br>
 S: <i>Für wie viele Personen oder für welche Menge einer Zutat möchtest du kochen?  </i><br>
-U: <i>Ich möchte für eins Komma fünf Kilo Hackfleisch kochen.  </i><br>
-S: <i>Möchtest du das Rezept für eins Komma fünf Kilogramm Hackfleisch umrechnen?  </i><br>
+U: <i>Ich möchte für 800 Gramm Hackfleisch kochen.  </i><br>
+S: <i>Möchtest du das Rezept für 800 Gramm Hackfleisch, gemischtes umrechnen?  </i><br>
 U: <i>Richtig.  </i><br>
 S: <i>Die Mengenangaben wurden umgerechnet. Möchtest du direkt loslegen oder hättest du gerne Hilfe, um zu erfahren, wie du das Kochbuch verwenden kannst?  </i><br>
 U: <i>Weiter.  </i><br>
