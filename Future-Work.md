@@ -5,12 +5,12 @@ Bei den meistern der hier aufgeführten Erweiterungen handelt es sich um Funktio
 
 ### Übersicht
 [Wichtige Erweiterungen](#wichtige-erweiterungen)  
-[Benutzerprofile](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#benutzerprofile)  
-[Zutateninfos](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#zutateninfos)  
-[Mehrere Rezepte](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#mehrere-rezepte)  
-[Suchanfragen](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#suchanfragen)  
-[Benutzerfreundlichkeit verbessern](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#benutzerfreundlichkeit-verbessern)  
-[Fazit](https://github.com/dialogos-saar18/Paschta/wiki/Future-Work#fazit)
+[Benutzerprofile](#benutzerprofile)  
+[Zutateninfos](#zutateninfos)  
+[Mehrere Rezepte](#mehrere-rezepte)  
+[Suchanfragen](#suchanfragen)  
+[Benutzerfreundlichkeit verbessern](#benutzerfreundlichkeit-verbessern)  
+[Fazit](#fazit)
 
 ### Wichtige Erweiterungen
 
