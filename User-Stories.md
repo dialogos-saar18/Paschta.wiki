@@ -35,7 +35,7 @@ S: <i>Du kannst mich nach einzelnen oder allen Zutaten fragen. Ich kann dir auch
 U: <i>Gerne.  </i><br>
 S: <i>Zu welcher der Funktionen möchtest du mehr wissen - Anleitung, Zutaten, Einkaufszettel oder weitere Informationen?  </i><br>
 U: <i>Zu weiteren Optionen.  </i><br>
-S: <i>Du kannst - sofern im Rezept vorhanden, nach den Kalorien, dem Schwierigkeitsgrad, der Arbeitszeit, der Zubereitungszeit und der Koch beziehungsweise Backzeit sowie nach der Gesamtdauer fragen.  
+S: <i>Du kannst - sofern im Rezept vorhanden - nach den Kalorien, dem Schwierigkeitsgrad, der Arbeitszeit, der Zubereitungszeit und der Koch- beziehungsweise Backzeit sowie nach der Gesamtdauer fragen.  
 Möchtest du noch etwas wissen?  </i><br>
 U: <i>Eigentlich nicht.  </i><br>
 (zurück zum Hauptdialog)  
@@ -43,7 +43,7 @@ U: <i>Eigentlich nicht.  </i><br>
 
 <h3>Schnell zum Hauptdialog</h3>
 <p>Ich kenne den Dialogverlauf schon gut und kann daher den Hilfedialog überspringen und direkt in den Hauptdialog.  </p>
-S: <i>Ich habe das Rezept für „Fischsuppe von Gummiadler“ geladen. Das Rezept ist auf sechs Personen ausgelegt. Möchtest du die Mengenangaben ändern?  </i><br>
+S: <i>Ich habe das Rezept für „Fischsuppe von Gummiadler“ geladen. Das Rezept ist auf sechs Portionen ausgelegt. Möchtest du die Mengenangaben ändern?  </i><br>
 U: <i>Das will ich nicht.  </i><br>
 S: <i>Möchtest du direkt loslegen oder hättest du gerne Hilfe, um zu erfahren, wie du das Kochbuch verwenden kannst?  </i><br>
 U: <i>Weiter.  </i><br>
@@ -65,19 +65,19 @@ U: <i>Sag mir alle Zutaten.</i><br>
 S: <i>Soll ich die Zutaten auf einmal oder einzeln der Reihe nach vorlesen?</i><br>
 U: <i>Schritt für Schritt.</i> <br>  
 S: <i>Die Zutaten werden dir einzeln vorgelesen. Du kannst die Zutaten direkt oder später auf deinen Einkaufszettel schreiben lassen.  <br> 
-Du brauchst 6 Ei(er).</i>  <br> 
+Du brauchst 180 g Mehl.</i><br>   
+U: <i>Was?</i>  <br> 
+S: <i>180 g Mehl.</i><br>   
+U: <i>Verstanden.</i>  <br>  
 U: <i>Weiter.</i>  <br> 
 S: <i>240 g Zucker.</i> <br>   
 U: <i>Setz das auf den Einkaufszettel.</i>  <br> 
 S: <i>Dein Einkaufszettel wurde ergänzt.</i>  <br> 
 U: <i>Okay.</i>  <br> 
-S: <i>Ein Päckchen Vanillezucker.</i>  <br> 
+S: <i>Eins Päckchen Vanillezucker.</i>  <br> 
 U: <i>Auf die Liste.</i>  <br> 
 S: <i>Dein Einkaufszettel wurde ergänzt.</i>  <br> 
 U: <i>Gut.</i>  <br> 
-S: <i>180 g Mehl.</i><br>   
-U: <i>Was?</i>  <br> 
-S: <i>180 g Mehl.</i><br>   
-U: <i>Verstanden.</i>  <br> 
-S: <i>Das waren alle Zutaten.</i>  <br> 
+S: <i>Sechs Eier. <br>
+Das waren alle Zutaten.</i>  <br> 
 
