@@ -1,3 +1,5 @@
+<h1>Paschta: Projektdokumentation</h1>
+
 Welcome to the Paschta wiki! Hier entsteht gerade die Projektdokumentation zum Softwareprojekt von Katharina und Theresa.
 
 
