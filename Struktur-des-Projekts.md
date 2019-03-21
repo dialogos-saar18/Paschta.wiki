@@ -41,13 +41,13 @@ Die Rezeptklasse vereint alle Funktionen, die es erlauben, Informationen aus dem
 <li><code>self.portionen</code></li>.
 <li><code>self.eigenschaften</code></li>.
 </ul>
-Nachdem das Programm den Quelltext der Rezeptseite mit dem <i>BeautifulSoup</i>-Parser geparst hat, wird <code>self.schritt</code> mit <code>0</code> initialisiert; für die restlichen Attribute gibt es Initialisierungsfunktionen, die die Informationen aus dem Quelltext beziehen/#extrahieren. <br>
-Zu letzteren gibt es auch jeweils eine <code>get_</code>...-Funktion, die für die entsprechenden Informationen Ausgabestrings berechnet:
+<code>self.schritt</code> wird mit <code>0</code> initialisiert; für die restlichen Attribute gibt es Initialisierungsfunktionen, die die Informationen aus dem Quelltext der #Rezeptseite beziehen/#extrahieren. Dafür benutzen wir den <code>BeautifulSoup</code>-Parser. Außerdem werden die Abkürzungen bei den Mengenangaben mit der Funktion <code>e_ausschreiben</code> aus <code>einheiten_transf.py</code> ausgeschrieben und Zeitangaben vereinheitlicht. <br>
+Zu den Attributen gibt es auch entsprechende <code>get_</code>...-Funktionen, die für die entsprechenden Informationen Ausgabestrings berechnen:
 <ul>
 <li><code>get_title</code>: Gibt den Titel zurück.</li>.
 <li><code>get_schritt(argument)</code>: Gibt je nach Argument und abhängig vom Schrittzähler <code>self.schritt</code> einen Teil oder die ganze Zubereitungsanweisung zurück (siehe auch #oben).</li>.
 <li><code>get_zutat(bezeichnung)</code>: Gibt eine Auflistung von allen Zutaten (<code>bezeichnung</code> hat den Wert<i>"all"</i>) mit Mengenangaben im Sinner einer Einkaufsliste oder die Mengenangaben für eine bestimmte Zutat (<code>bezeichnung</code> ist die Bezeichnung der Zutat) zurück.<br>
-Außerdem gibt es die Funktionen <code>ingredients()</code> und <code>einheiten()</i>, die eine <u>Liste</u> aller Zutatenbezeichnungen bzw. aller Einheiten, die im Rezept verwendet werden zurückgeben. </li>.
+Außerdem gibt es die Funktionen <code>ingredients()</code> und <code>einheiten()</i>, die eine <u>Liste</u> aller Zutatenbezeichnungen bzw. aller Einheiten, die im Rezept verwendet werden zurückgeben. Die Funktion <code>contains(zutat)</code> gibt als <i>String</i> einen Antwortsatz auf die Frage, ob eine bestimmte Zutat benötigt wird, zurück. </li>.
 <li><code>get_portions()</code>: Gibt zurück, für wie viele Portionen die Mengenangaben kalkuliert sind. </li>.
 <li><code>get_property(key)</code>: Gibt die Werte zu den zusätzlichen Informationen (z. B. Koch-/Backzeit, Kalorien, ...) eines Rezeptes zurück. </li>.
 </ul>
