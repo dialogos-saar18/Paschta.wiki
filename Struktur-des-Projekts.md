@@ -1,3 +1,5 @@
+#wichtige Variablen des Dialogs
+
 Unser Softwareprojekt Paschta lässt sich in 3 Komponenten aufteilen. Die Komponente, die Paschta zu einem Dialogsystem macht, ist die Dialogos Datei <code>Kochbuch_ohne_Liste.dos</code>, bzw. <code>Kochbuch_mit_Liste.dos</code>. Die Dialogos Datei enthält den Dialog, der die Interaktion mit dem Benutzer steuert, die Spracheingaben verarbeitet und dem Benutzer antwortet. Die zweite Komponente, der Jython Client fungiert als eine Art Schnittstelle zwischen der Dialogos Datei und dem 3. Teil von Paschta, den Python Skripten die die Rezeptklasse definieren, die dafür verantwortlich ist, die Chefkoch-Rezepte so zu verarbeiten, dass sie im Dialog genutzt werden können.
 
 ## Dialog
@@ -9,10 +11,10 @@ Der wichtigste Knoten des Hauptdialogs ist ein Spracherkennerknoten, der die Spr
 <ol>
 <li>Zutaten: Im Dialogverlauf können die Zutaten einzeln oder als vollständige Liste angehört werden. Außerdem kann man die Zutaten einzeln oder gesammelt, jeweils inklusive der Mengenangaben, auf eine "Einkaufsliste" setzen lassen. Die Einkaufsliste ist eine <code>.txt</code>-Datei, die in dem Ordner erstellt wird, in dem der CLient liegt. Die Datei wird nach dem Rezepttitel benannt.</li>
 <li>Einkaufszettel: Die Zutatenliste inklusive der zugehörigen Mengenangaben wird auf eine "Einkaufsliste" geschrieben. Die Einkaufsliste ist eine <code>.txt</code>-Datei, die in dem Ordner erstellt wird, in dem der CLient liegt. Die Datei wird nach dem Rezepttitel benannt. Gegebenenfalls wird eine bereits vorhandene Einkaufsliste für das selbe Rezept überschrieben. </li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>Anleitung: Die Zubereitungsanweisungen können gestaffelt oder zusammenhängend angehört werden. Das System beginnt immer mit dem ersten Schritt. </li>
+<li>Einzelschritt (<code>["anleitung",term]</code>): So kann durch die einzelnen Zubereitungsschritte navigiert werden. Durch die Variable <code>term</code> wird bestimmt, welcher Schritt ausgegeben werden soll. Mögliche Spracheingaben dafür sind beispielsweise <i>"nächster Schritt"</i>, <i>"vorheriger Schritt"</i>, <i>"erster Schritt"</i>, <i>"letzter Schritt"</i>, <i>"nochmal"</i>, sowie weitere ähnliche Formulierungen, die unter diese fünf Kategorien fallen. </li>
+<li>Mengenangaben (<code>["zutaten", term]</code): Der Nutzer kann nach Mengenangaben für einzelne Zutaten fragen (z. B. <i>"Wie viel Zucker brauche ich?"</i>). Mit der Variablen <code>term</code> wird die Bezeichnung der Zutat übergeben. </li>
+<li>Zusatzinformation (<code>["eigenschaft", term"]</code>): In dieser Kategorie werden die Fragen nach den Eigenschaften des Rezepts zusammengefasst. Dazu gehören <i>Arbeitszeit</i>, <i>Ruhezeit</i>, <i>Koch-/Backzeit</i>, <i>Gesamtzeit</i>, <i>Schwierigkeitsgrad</i> und <i>Kalorien</i>. </li>
 <li></li>
 <li></li>
 <li></li>
