@@ -1,5 +1,6 @@
 #wichtige Variablen des Dialogs
 #für Hauptdialog und generell mehr Beispielsätze? (Spracheingaben)
+#Mehtode oder Funktion in Python die richtige Bezeichnung?
 
 Unser Softwareprojekt Paschta lässt sich in 3 Komponenten aufteilen. Die Komponente, die Paschta zu einem Dialogsystem macht, ist die Dialogos Datei <code>Kochbuch_ohne_Liste.dos</code>, bzw. <code>Kochbuch_mit_Liste.dos</code>. Die Dialogos Datei enthält den Dialog, der die Interaktion mit dem Benutzer steuert, die Spracheingaben verarbeitet und dem Benutzer antwortet. Die zweite Komponente, der Jython Client fungiert als eine Art Schnittstelle zwischen der Dialogos Datei und dem 3. Teil von Paschta, den Python Skripten die die Rezeptklasse definieren, die dafür verantwortlich ist, die Chefkoch-Rezepte so zu verarbeiten, dass sie im Dialog genutzt werden können.
 
@@ -24,7 +25,7 @@ Der wichtigste Knoten des Hauptdialogs ist ein Spracherkennerknoten, der die Spr
 Bevor der Dialog beendet wird, stellt das System noch eine #Bestätigungsfrage. Der Nutzer kann entweder den Dialog verlassen oder zum Hauptdialog zurückkehren.
 
 ## Client
-Als Client bezeichnen wir das Objekt der Klasse <code>Main(Client)</code>, das bei der Ausführung von <code>paschtaClient.py</code> erzeugt wird. Der Client bildet die Schnittstelle zwischen den Ein- und Ausgabeknoten des Dialogs und dem Rezept/#<code>Recipe</code>-Objekt, in dem die Informationen aus dem Chefkochrezept verarbeitet werden.
-Sie steht ja im Client und gewissermaßen ist sie ja auch eine Art Schnittstelle zwischen dem Benutzer und der Rezeptklasse. Andererseits passt sie nicht hunderprozentig dazu. Die Frage ist nur, ob es Sinn macht, die GUI gesondert zu betrachten, da sie bei uns ja nicht sehr viel macht.Ergänzung zum Dialog, der aber direkt auf der Schnittstelle (daher auch in derselben Datei wie der Client) und nicht im Dialog selber realisiert wird.
+Als Client bezeichnen wir das Objekt der Klasse <i>Main(Client)</i>, das bei der Ausführung von <code>paschtaClient.py</code> erzeugt wird. Vom Grundgerüst der Klasse <i>Client</i> haben wir nur die Funktion <code>output</code> ergänzt. Unser Client bildet die Schnittstelle zwischen den Ein- und Ausgabeknoten des Dialogs und dem Rezept/#<code>Recipe</code>-Objekt, in dem die Informationen aus dem Chefkochrezept verarbeitet werden. Genauer gesagt übersetzt der Client die Ausgaben des Dialogs, die der Funktion <code>output</code> als Argument <caode>value</code> übergeben werden, in Funktionsaufrufe auf dem Rezept/#<code>Recipe</code>-Objekt und sendet ggf. die Rückgabewerte dieser Funktionsaufrufe zurück an den Dialog. #tabellarische Auflistung aller Ausgaben und deren Funktionsaufrufe mit kurzer Beschreibung, was passiert <br>
+Eine Ausnahme bildet der Funktionsaufruf <code>self.gui()</code>. Dieser geschieht während der Initialisierung des Dialogs. Die Funktion <code>gui()</code> öffnet eine GUI mit einer Eingabezeile, in die der Nutzer die URL des Chefkochrezepts eintragen kann. Desweiteren wird mit der URL das Objekt der Klasse <i>Recipe</i> erstellt, auf dem im weiteren Dialogverlauf gearbeitet wird. Die Funktion ist keine Funktion der Klasse <i>Recipe</i>, sondern eine Hilfsfunktion des Clients. Sie stellt eine direkte Schnittstelle zwischen Nutzer und Rezeptklasse und somit eine Ergänzung zum Dialog dar, die aber im Client realisiert wird.
 
 ## Rezept Klasse
