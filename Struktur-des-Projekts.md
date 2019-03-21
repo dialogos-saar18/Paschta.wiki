@@ -23,7 +23,8 @@ Der wichtigste Knoten des Hauptdialogs ist ein Spracherkennerknoten, der die Spr
 </ol>
 Bevor der Dialog beendet wird, stellt das System noch eine #Bestätigungsfrage. Der Nutzer kann entweder den Dialog verlassen oder zum Hauptdialog zurückkehren.
 
-
 ## Client
+Als Client bezeichnen wir das Objekt der Klasse <code>Main(Client)</code>, das bei der Ausführung von <code>paschtaClient.py</code> erzeugt wird. Der Client bildet die Schnittstelle zwischen den Ein- und Ausgabeknoten des Dialogs und dem Rezept/#<code>Recipe</code>-Objekt, in dem die Informationen aus dem Chefkochrezept verarbeitet werden.
+Sie steht ja im Client und gewissermaßen ist sie ja auch eine Art Schnittstelle zwischen dem Benutzer und der Rezeptklasse. Andererseits passt sie nicht hunderprozentig dazu. Die Frage ist nur, ob es Sinn macht, die GUI gesondert zu betrachten, da sie bei uns ja nicht sehr viel macht.Ergänzung zum Dialog, der aber direkt auf der Schnittstelle (daher auch in derselben Datei wie der Client) und nicht im Dialog selber realisiert wird.
 
 ## Rezept Klasse
