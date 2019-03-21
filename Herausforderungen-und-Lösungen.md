@@ -6,15 +6,15 @@ Am Anfang des Softwareprojekts mussten wir uns erst einmal damit vertraut machen
 
 Auch bei der Entscheidung, wie der Dialog insgesamt strukturiert sein sollte, waren die Usertests sehr hilfreich. Nachdem wir uns entschieden hatten, welche Funktionen wir umsetzen wollten, war die Frage an welcher Stelle im Dialog welche der Benutzer welche Möglichkeiten haben sollte. Ursprünglich war unser Dialog so aufgebaut (siehe Abbildung 1), dass der Benutzer an dem Spracherkennerknoten nach dem (eventuellen) Umrechnen der Zutaten (_Spracherkenner 1_) 4 Möglichkeiten hatte: Wie in der aktuellen Version von _Paschta_, konnte man sich die Zutatenliste vorlesen lassen, einen Einkaufszettel schreiben lassen oder die ganze Anleitung vorgelesen bekommen. Außerdem gab es die Möglichkeit nach weiteren Informationen zu fragen. Allerdings konnten diese Informationen nicht direkt an dem gleichen Spracherkennerknoten abgefragt werden. Stattdessen musste zuerst mit _"weitere Informationen"_ (oder ähnlichem) geantwortet werden, damit der Dialog in den Untergraphen für die weiteren Informationen ging. An dem Spracherkennerknoten in dem Untergraphen (_Spracherkenner 2_) konnte man dann nach den Mengenangaben für Zutaten, den einzelnen Schritten, dem Schwierigkeitsgrad, den Zeiten und den Kalorien fragen, sowie ob eine Zutat benötigt wurde. Einmal in diesem Untergraph angekommen war es allerdings nicht mehr möglich, zum Knoten _Spracherkenner 1_ zurückzukehren. Die Usertests zeigten uns jedoch, dass diese Unterteilung nicht so sinnvoll war, wie wir ursprünglich dachten. Unsere Testpersonen fragten nämlich häufig schon bei dem _Spracherkenner 1_ Knoten nach Angaben, die wir erst im Untergraphen bereitstellten und wollten umgekehrt auch wieder nach Funktionen nutzen, die nur außerhalb des Untergraphen verfügbar waren, wenn sie sich in dem Untergraphen befanden. Diese Beobachtung und das Feedback der Testpersonen führten dazu, dass wir die Struktur des Dialogs wieder überdachten und zu unserer aktuellen Struktur abänderten (siehe Abbbildung 2 und [Struktur des Programms - Dialog](https://github.com/dialogos-saar18/Paschta/wiki/Struktur-des-Projekts#dialog)). 
 
-<\br>
-<\br>
+</br>  
+</br>
 ![Abbildung 1: alte Struktur](https://user-images.githubusercontent.com/36165516/54758754-126d5c00-4bed-11e9-915d-0dcc6fde8468.png)
-<\br>
-<\br>
+</br>  
+</br>
 
 ![Abbildung 2: aktuelle Struktur](https://user-images.githubusercontent.com/36165516/54758765-1600e300-4bed-11e9-9dc1-973280b825cd.png)
-<\br>
-<\br>
+</br>  
+</br>
 
 Außerdem fügten wir nach den Usertests noch den Untergraph Anleitung hinzu. Davor hatten wir kurze Anweisungen in den Sprachsyntheseknoten, die den Benutzer darüber informieren sollten, nach was im nächsten Spracherkennerknoten gefragt werden konnte. Die Schwierigkeit bei den Anleitungen war, zu entscheiden wie lang und ausführlich diese sein sollten. Sind die Anleitungen zu kurz, erschwert das den Umgang mit _Paschta_, da man, wenn man nicht bereits vertraut ist mit dem Programm, nicht weiß, was man wann sagen und fragen kann. Zu lange Anleitungen aber können nervig sein, wenn sich ein Benutzer schon gut mit der Funktionsweise von _Paschta_ auskennt und trotzdem jedes Mal, bevor er etwas fragen kann, sich noch einmal ausführlich anhören muss, welche Möglichkeiten er hat. Um einen Kompromiss zwischen zu langen und zu kurzen Anleitungen zu erreichen, entschieden wir uns dafür, den Untergraph Anleitung zu erstellen. Dieser bietet dem Benutzer 3 Möglichkeiten: die Anleitung zu überspringen, einen kurzen Überblick über die möglichen Funktionen zu bekommen oder zusätzlich noch genauere Erklärungen zu erhalten. 
 
