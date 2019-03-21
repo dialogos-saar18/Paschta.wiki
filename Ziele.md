@@ -22,3 +22,7 @@ Manche Funktionen des Dialogs erfordern sorgfältigeres Grounding als andere. Be
 
 <h3>Praxisbezug</h3> #Praxistauglichkeit
 Schließlich #war/ist es uns wichtig, dass unser Projekt gerechtfertigt ist. Es soll(#te) so gestaltet sein, dass es auch in der "echten Welt" außerhalb des Softwareprojekts Verwendung finden könnte. Das bedeutet, es muss Bedarf dafür vorhanden sein, es muss zugänglich und benutzbar sein und es muss im Praxistest auf positive Resonanz stoßen. Als Prototyp ist unser Projekt #überzeugend. Allerdings weist er stellenweise noch Lücken auf, die eine tatsächliche Benutzung in der Küche eher unwahrscheinlich machen. Dennoch können wir den Rückmeldungen aus Usertests und Vorführungen entnehmen, dass der Bedarf definitiv gegeben ist. Daher lohnt es sich, das Projekt noch benutzerfreundlicher zu gestalten und mehr Funktionen hinzuzufügen, sodass man es sich tatsächlich zu einem geeigneten Küchenhelfer entwickelt (siehe auch #[[Future Work]]).
+
+<br>
+<br>
+Autor: Theresa Schmidt
