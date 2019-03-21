@@ -41,16 +41,22 @@ Die Rezeptklasse vereint alle Funktionen, die es erlauben, Informationen aus dem
 <li><code>self.portionen</code></li>.
 <li><code>self.eigenschaften</code></li>.
 </ul>
-Nachdem das Programm den Quelltext der Rezeptseite geparst hat, wird <code>self.schritt</code> mit <code>0</code> initialisiert; für die restlichen Attribute gibt es Initialisierungsfunktionen, die die Informationen aus dem Quelltext beziehen/#extrahieren. <br>
+Nachdem das Programm den Quelltext der Rezeptseite mit dem <i>BeautifulSoup</i>-Parser geparst hat, wird <code>self.schritt</code> mit <code>0</code> initialisiert; für die restlichen Attribute gibt es Initialisierungsfunktionen, die die Informationen aus dem Quelltext beziehen/#extrahieren. <br>
 Zu letzteren gibt es auch jeweils eine <code>get_</code>...-Funktion, die für die entsprechenden Informationen Ausgabestrings berechnet:
 <ul>
 <li><code>get_title</code>: Gibt den Titel zurück.</li>.
 <li><code>get_schritt(argument)</code>: Gibt je nach Argument und abhängig vom Schrittzähler <code>self.schritt</code> einen Teil oder die ganze Zubereitungsanweisung zurück (siehe auch #oben).</li>.
-<li><code>get_zutat(bezeichnung)</code>: Gibt eine Auflistung von allen Zutaten mit Mengenangaben im Sinner einer Einkaufsliste oder die Mengenangaben für eine bestimmte Zutat zurück. </li>.
-<li><code>self.portionen</code></li>.
-<li><code>self.eigenschaften</code></li>.
+<li><code>get_zutat(bezeichnung)</code>: Gibt eine Auflistung von allen Zutaten (<code>bezeichnung</code> hat den Wert<i>"all"</i>) mit Mengenangaben im Sinner einer Einkaufsliste oder die Mengenangaben für eine bestimmte Zutat (<code>bezeichnung</code> ist die Bezeichnung der Zutat) zurück.<br>
+Außerdem gibt es die Funktionen <code>ingredients()</code> und <code>einheiten()</i>, die eine <u>Liste</u> aller Zutatenbezeichnungen bzw. aller Einheiten, die im Rezept verwendet werden zurückgeben. </li>.
+<li><code>get_portions()</code>: Gibt zurück, für wie viele Portionen die Mengenangaben kalkuliert sind. </li>.
+<li><code>get_property(key)</code>: Gibt die Werte zu den zusätzlichen Informationen (z. B. Koch-/Backzeit, Kalorien, ...) eines Rezeptes zurück. </li>.
 </ul>
-
+Weitere Funktionen sind:
+<ul>
+<li><code>einkaufszettel(option)</code>: Erstellt bzw. ergänzt eine Einkaufsliste als <code>.txt</code>-Datei, die nach dem Titel des Rezepts benannt ist. Die Funktion nimmt als Argument entweder <i>"all"</i> oder einen String, der in der entsprechenden Datei hinzugefügt wird. Im ersten Fall wird ein neuer, vollständiger Einkauszettel erstellt; evtl. bereits vorhandene Einträge werden überschrieben. </li>
+<li><code>umrechnen(anzahl, angabe)</code>: Die Mengenangaben werden nach Personenanzahl oder nach der Menge einer bestimmten Zutat umgerechnet. Die Funktion benutzt die Funktionen <code>e_umrechnen</code> aus <code>einheiten_transf.py</code>, um zwischen verschiedenen Einheiten umzurechnen. </li>
+<li><code>contains(</code>:
+</ul>
 <br>
 <br>
 Autoren: Theresa Schmidt, Katharina Stein
