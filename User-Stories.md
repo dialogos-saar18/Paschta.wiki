@@ -80,3 +80,6 @@ U: <i>Gut.</i>  <br>
 S: <i>Sechs Eier. <br>
 Das waren alle Zutaten.</i>  <br> 
 
+<br>
+<br>
+Autor: Theresa Schmidt
