@@ -20,7 +20,7 @@ Bei vielen Rezepten kommt es vor, dass die Zutaten in der Auflistung so untertei
 
 Das Programm würde dann so abgeändert werden, dass der Benutzer auf die Frage _"Wie viel Zucker brauch ich?"_ folgende Antwort bekäme: _"Du brauchst insgesamt 200 Gramm Zucker. 150 g Zucker für den Teig und 50 g Zucker für die Füllung."_  Optimal wäre auch die Möglichkeit, direkt _"Wie viel Zucker brauche ich für den Teig?"_ fragen zu können.
 
-![Abb 1: Rezepte mit Zutatenaufteilung](https://user-images.githubusercontent.com/36165516/54492862-6238e400-48ca-11e9-99ad-7cb6377692ef.png)
+![Abb 1: Rezepte mit Zutatenaufteilung](https://user-images.githubusercontent.com/36165516/54772346-700ea200-4c07-11e9-8c7d-2dfa82622633.png)
 *Abbildung 1*
 
 ### Benutzerprofile
@@ -45,7 +45,7 @@ Immer mal wieder kommt es beim Kochen vor, dass im Rezept eine Zutat erwähnt wi
 
 Mit dieser Erweiterung bekommt der Benutzer die Möglichkeit, wenn er z.B. vorgelesen bekommt: _"Du brauchst 100g Guter Heinrich"_, direkt nachzufragen, um was es sich dabei eigentlich handelt. Bekommt der Benutzer dann als Antwort direkt die Suchergebnisse von Google, kann er sich, wortwörtlich, selbst eine Bild davon machen, was genau er für die Zubereitung benötigt. 
 
-![Abb 2: Suchergenis für Guter Heinrich](https://user-images.githubusercontent.com/36165516/54492836-3158af00-48ca-11e9-9ec9-8feb5f339a90.png)
+![Abb 2: Suchergenis für Guter Heinrich](https://user-images.githubusercontent.com/36165516/54492799-dd4dca80-48c9-11e9-9cf9-55cedb9ee1fa.png)
 *Abbildung 2: Suchergebnis für Guter Heinrich*
 
 ### Mehrere Rezepte 
