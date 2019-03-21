@@ -3,6 +3,9 @@
 #Mehtode oder Funktion in Python die richtige Bezeichnung?
 
 Unser Softwareprojekt Paschta lässt sich in 3 Komponenten aufteilen. Die Komponente, die Paschta zu einem Dialogsystem macht, ist die Dialogos Datei <code>Kochbuch_ohne_Liste.dos</code>, bzw. <code>Kochbuch_mit_Liste.dos</code>. Die Dialogos Datei enthält den Dialog, der die Interaktion mit dem Benutzer steuert, die Spracheingaben verarbeitet und dem Benutzer antwortet. Die zweite Komponente, der Jython Client fungiert als eine Art Schnittstelle zwischen der Dialogos Datei und dem 3. Teil von Paschta, den Python Skripten die die Rezeptklasse definieren, die dafür verantwortlich ist, die Chefkoch-Rezepte so zu verarbeiten, dass sie im Dialog genutzt werden können.
+* <a href=#Dialog>Dialog</a>
+* <a href=#Client>Client</a>
+* <a href=#Rezeptklasse>Rezeptklasse</a>
 
 ## Dialog
 Der Dialog besteht aus mehreren Abschnitten. Im Unterdialog <i>Initialisierung</i> wird der Nutzer aufgefordert, die URL für das gewünschte Rezept in das Textfeld einer GUI einzugeben. Der Dialog wird erst fortgesetzt, wenn DialogOS eine Bestätigung vom Client erhält, dass das Rezept eingelesen wurde. Daraufhin fragt der Dialog Informationen ab. Diese werden in den Variablen des Dialog (also innerhalb von DialogOS) abgelegt. Außerdem wird die Grammatik für die Spracherkennung des Hauptdialogs berechnet. Schließlich wird die Initialisierung per Sprachausgabe bestätigt. <br>
@@ -28,4 +31,26 @@ Bevor der Dialog beendet wird, stellt das System noch eine #Bestätigungsfrage. 
 Als Client bezeichnen wir das Objekt der Klasse <i>Main(Client)</i>, das bei der Ausführung von <code>paschtaClient.py</code> erzeugt wird. Vom Grundgerüst der Klasse <i>Client</i> haben wir nur die Funktion <code>output</code> ergänzt. Unser Client bildet die Schnittstelle zwischen den Ein- und Ausgabeknoten des Dialogs und dem Rezept/#<code>Recipe</code>-Objekt, in dem die Informationen aus dem Chefkochrezept verarbeitet werden. Genauer gesagt übersetzt der Client die Ausgaben des Dialogs, die der Funktion <code>output</code> als Argument <caode>value</code> übergeben werden, in Funktionsaufrufe auf dem Rezept/#<code>Recipe</code>-Objekt und sendet ggf. die Rückgabewerte dieser Funktionsaufrufe zurück an den Dialog. #tabellarische Auflistung aller Ausgaben und deren Funktionsaufrufe mit kurzer Beschreibung, was passiert <br>
 Eine Ausnahme bildet der Funktionsaufruf <code>self.gui()</code>. Dieser geschieht während der Initialisierung des Dialogs. Die Funktion <code>gui()</code> öffnet eine GUI mit einer Eingabezeile, in die der Nutzer die URL des Chefkochrezepts eintragen kann. Desweiteren wird mit der URL das Objekt der Klasse <i>Recipe</i> erstellt, auf dem im weiteren Dialogverlauf gearbeitet wird. Die Funktion ist keine Funktion der Klasse <i>Recipe</i>, sondern eine Hilfsfunktion des Clients. Sie stellt eine direkte Schnittstelle zwischen Nutzer und Rezeptklasse und somit eine Ergänzung zum Dialog dar, die aber im Client realisiert wird.
 
-## Rezept Klasse
+## Rezeptklasse
+Die Rezeptklasse vereint alle Funktionen, die es erlauben, Informationen aus dem Rezept abzufragen, diese abzuspeichern und zu bearbeiten. Ein Objekt der Klasse <code>Recipe</code> hat die folgenden Attribute:
+<ul>
+<li><code>self.title</code></li>.
+<li><code>self.anleitung</code></li>.
+<li><code>self.schritt</code></li>
+<li><code>self.zutaten</code></li>.
+<li><code>self.portionen</code></li>.
+<li><code>self.eigenschaften</code></li>.
+</ul>
+Nachdem das Programm den Quelltext der Rezeptseite geparst hat, wird <code>self.schritt</code> mit <code>0</code> initialisiert; für die restlichen Attribute gibt es Initialisierungsfunktionen, die die Informationen aus dem Quelltext beziehen/#extrahieren. <br>
+Zu letzteren gibt es auch jeweils eine <code>get_</code>...-Funktion, die für die entsprechenden Informationen Ausgabestrings berechnet:
+<ul>
+<li><code>get_title</code>: Gibt den Titel zurück.</li>.
+<li><code>get_schritt(argument)</code>: Gibt je nach Argument und abhängig vom Schrittzähler <code>self.schritt</code> einen Teil oder die ganze Zubereitungsanweisung zurück (siehe auch #oben).</li>.
+<li><code>get_zutat(bezeichnung)</code>: Gibt eine Auflistung von allen Zutaten mit Mengenangaben im Sinner einer Einkaufsliste oder die Mengenangaben für eine bestimmte Zutat zurück. </li>.
+<li><code>self.portionen</code></li>.
+<li><code>self.eigenschaften</code></li>.
+</ul>
+
+<br>
+<br>
+Autoren: Theresa Schmidt, Katharina Stein
