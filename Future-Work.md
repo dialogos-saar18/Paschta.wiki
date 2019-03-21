@@ -16,11 +16,12 @@ Bei den meistern der hier aufgeführten Erweiterungen handelt es sich um Funktio
 
 Wie unter [[Herausforderungen und Lösungen]] beschrieben, ist es uns bisher noch nicht gelungen, eine umfangreiche Liste mit Zutaten in die dynamische Grammatik des Spracherkenners zu integrieren. Diese Erweiterung ist für allem für die `contains` Funktion (also die Möglichkeit, zu erfragen ob eine bestimmte Zutat benötigt wird) essentiell. Auch für die Rezeptsuche (siehe unten) ist es notwendig, dass der Spracherkenner die Namen von Zutaten und Gerichten verstehen und verarbeiten kann. Daher steht es im Vordergrund, dieses Problem in Zukunft zu lösen. 
 
-Bei vielen Rezepten kommt es vor, dass die Zutaten in der Auflistung so unterteilt sind, dass man schon an der Zutatenliste erkennen kann, für welchen Teil des Gerichts eine Zutat benötigt wird (siehe Abb 1). Da wir die Zutatenangaben in der Rezeptklasse in Form von dictionaries speichern, mit den Zutaten als keys, würde bei dem Beispiel in der Abbildung die erste Mengenangabe für Zucker einfach überschrieben werden mit der Mengenangabe für die Füllung. Aus zeitlichen Gründen konnten wir dieses Problem nicht mehr lösen, aber aufgrund der Häufigkeit von mehrfachen Nennungen einer Zutat zählt dies zu den derzeit wichtigsten geplanten Änderungen. 
+Bei vielen Rezepten kommt es vor, dass die Zutaten in der Auflistung so unterteilt sind, dass man schon an der Zutatenliste erkennen kann, für welchen Teil des Gerichts eine Zutat benötigt wird (siehe Abbildung 1). Da wir die Zutatenangaben in der Rezeptklasse in Form von dictionaries speichern, mit den Zutaten als keys, würde bei dem Beispiel in der Abbildung die erste Mengenangabe für Zucker einfach überschrieben werden mit der Mengenangabe für die Füllung. Aus zeitlichen Gründen konnten wir dieses Problem nicht mehr lösen, aber aufgrund der Häufigkeit von mehrfachen Nennungen einer Zutat zählt dies zu den derzeit wichtigsten geplanten Änderungen. 
 
 Das Programm würde dann so abgeändert werden, dass der Benutzer auf die Frage _"Wie viel Zucker brauch ich?"_ folgende Antwort bekäme: _"Du brauchst insgesamt 200 Gramm Zucker. 150 g Zucker für den Teig und 50 g Zucker für die Füllung."_  Optimal wäre auch die Möglichkeit, direkt _"Wie viel Zucker brauche ich für den Teig?"_ fragen zu können.
 
 ![Abb 1: Rezepte mit Zutatenaufteilung](https://user-images.githubusercontent.com/36165516/54492862-6238e400-48ca-11e9-99ad-7cb6377692ef.png)
+*Abbildung 1*
 
 ### Benutzerprofile
 
@@ -45,6 +46,7 @@ Immer mal wieder kommt es beim Kochen vor, dass im Rezept eine Zutat erwähnt wi
 Mit dieser Erweiterung bekommt der Benutzer die Möglichkeit, wenn er z.B. vorgelesen bekommt: _"Du brauchst 100g Guter Heinrich"_, direkt nachzufragen, um was es sich dabei eigentlich handelt. Bekommt der Benutzer dann als Antwort direkt die Suchergebnisse von Google, kann er sich, wortwörtlich, selbst eine Bild davon machen, was genau er für die Zubereitung benötigt. 
 
 ![Abb 2: Suchergenis für Guter Heinrich](https://user-images.githubusercontent.com/36165516/54492836-3158af00-48ca-11e9-9ec9-8feb5f339a90.png)
+*Abbildung 2: Suchergebnis für Guter Heinrich*
 
 ### Mehrere Rezepte 
 
