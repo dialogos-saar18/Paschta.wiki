@@ -76,7 +76,7 @@ S: Welches der Rezepte möchtest du gerne kochen oder möchtest du die nächsten
 
 ### Benutzerfreundlichkeit verbessern
 
-Derzeit ist _Paschta_ nur als Client für Dialogos verfügbar. Dies hat den kleinen Nachteil, dass der Client zusätzlich zu Dialogos extra über die Kommandozeile gestartet werden muss. Um die Benutzerfreundlichkeit zu verbessern planen wir deshalb, ein Plugin für _Paschta_ zu implementieren, sodass das zusätzliche Starten des Clients in Zukunft wegfällt. 
+Derzeit ist _Paschta_ nur als Client für DialogOS verfügbar. Dies hat den kleinen Nachteil, dass der Client zusätzlich zu DialogOS extra über die Kommandozeile gestartet werden muss. Um die Benutzerfreundlichkeit zu verbessern planen wir deshalb, ein Plugin für _Paschta_ zu implementieren, sodass das zusätzliche Starten des Clients in Zukunft wegfällt. 
 
 Außerdem ist geplant, einen Alexa Skill für _Paschta_ bereitzustellen, damit unser Programm noch komfortabler über Alexa genutzt werden kann. 
 
