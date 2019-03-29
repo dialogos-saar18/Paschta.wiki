@@ -49,7 +49,7 @@ Wir empfehlen, den Dialog aus dem Programm heraus zu öffnen. Alternativ kann ma
 <li>Im oberen Bereich des Fensters auf <code>Ausführen</code> klicken, um den Dialog zu starten.<br>
 <img src="https://user-images.githubusercontent.com/36304889/52163474-cde03c80-26e2-11e9-8038-39111c5a537e.JPG"></li>
 <li>Wir empfehlen, ein Blootooth-Headset zu benutzten, um den Dialog optimal zu benutzen.</li>
-<li>(In <code>kochbuch_mit_liste.dos</code> muss im Scriptknoten <i>"Zutatenliste einlesen"</i> (hellblau, markiert mit einer roten Notiz) der Dateipfad für die Datei <code>Zutatenliste.txt</code> in der ersten Zeile ausgebessert werden. Dabei müssen Slashes (<code>/</code>), keine Backslashes (<code>\</code>) verwendet werden!)</li>
+<li>(Der Dialog <code>kochbuch_mit_liste.dos</code> ist im jetztigen Zustand nicht verwendbar. Es müssen noch Ausbesserungen an der Zutatenliste vorgenommen werden. Möchte man den Dialog ausführen, muss im Scriptknoten <i>"Zutatenliste einlesen"</i> (hellblau, markiert mit einer roten Notiz) der Dateipfad für die Datei <code>Zutatenliste.txt</code> in der ersten Zeile ausgebessert werden. Dabei müssen Slashes (<code>/</code>), keine Backslashes (<code>\</code>) verwendet werden!)</li>
 </ul>
 
 
