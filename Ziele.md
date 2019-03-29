@@ -16,7 +16,7 @@ Manche Funktionen des Dialogs erfordern sorgfältigeres Grounding als andere. Be
 
 <h3>Praxisbezug</h3> 
 Schließlich war es uns wichtig, dass unser Projekt gerechtfertigt ist. Es sollte so gestaltet sein, dass es auch in der "echten Welt" außerhalb des Softwareprojekts Verwendung finden könnte. Das bedeutet, es muss Bedarf dafür vorhanden sein, es muss zugänglich und benutzbar sein und es muss im Praxistest auf positive Resonanz stoßen. <br>
-Wir sind mit unserem Projekt sehr zufrieden. Allerdings ist es eher als Prototyp zu betrachten. Es weist stellenweise noch Lücken auf, die eine tatsächliche Benutzung in der Küche eher unwahrscheinlich machen. Dennoch können wir den Rückmeldungen aus Usertests und Vorführungen entnehmen, dass der Bedarf für ein ähnliches Dialogsystem tatsächlich gegeben ist. Daher lohnt es sich, das Projekt noch benutzerfreundlicher zu gestalten und mehr Funktionen hinzuzufügen, sodass es sich tatsächlich zu einem geeigneten Küchenhelfer entwickelt (siehe auch [[Future Work]]).
+Wir sind mit unserem Projekt soweit sehr zufrieden, da es bereits verwendet werden kann. Allerdings weist es stellenweise noch Lücken auf, die eine regelmäßige Benutzung in der Küche eher unwahrscheinlich machen. Dennoch können wir den Rückmeldungen aus Usertests und Vorführungen entnehmen, dass der Bedarf für ein ähnliches Dialogsystem tatsächlich gegeben ist. Daher lohnt es sich, das Projekt noch benutzerfreundlicher zu gestalten und mehr Funktionen hinzuzufügen, sodass es sich tatsächlich zu einem geeigneten Küchenhelfer entwickelt (siehe auch [[Future Work]]).
 
 <br>
 <br>
